@@ -3,9 +3,9 @@
    This is the only file the daily update edits: dates, news, sources.
    Keep summaries in your own words; every event/news item points to a SRC key.
    ===================================================================== */
-var SITE_VERSION = "2026-11-28.1";   /* bump on every change (also in version.json) */
-var INFO_UPDATED = "Nov 28, 2026";
-var INFO_UPDATED_AT = "2026-11-28T05:18:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
+var SITE_VERSION = "2026-11-29.1";   /* bump on every change (also in version.json) */
+var INFO_UPDATED = "Nov 29, 2026";
+var INFO_UPDATED_AT = "2026-11-29T05:24:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
 
 var SRC = {
  cal:{t:"K-State 2027–2028 Academic Calendar",u:"https://www.k-state.edu/registrar/students/calendar/2027-2028%20Academic-Calendar-for-Web.pdf",w:"Fall 2027 & Spring 2028 class dates, breaks, finals and commencement",g:"Academics & calendar"},
@@ -91,14 +91,17 @@ var SRC = {
  alar:{t:"K-State Athletics — Big first half propels 15/15 Alabama past K-State, 104-91",u:"https://www.kstatesports.com/news/2026/11/27/untitled-story",w:"Nov 26, 2026 Players Era 16 recap; Michigan next Fri., 4:30 p.m. CT on ESPNU",g:"News & athletics"},
  mich:{t:"Sports Illustrated (K-State On SI) — Disastrous week in Las Vegas raises concerns",u:"https://www.si.com/college/kstate/latest-news/disastrous-week-in-las-vegas-raises-major-concerns-for-k-state-basketball-01m8fvmc903j",w:"Nov 27, 2026: Michigan 98, K-State 69; 0-3 in Players Era 16",g:"News & athletics"},
  michw:{t:"Wichita Eagle via Yahoo Sports — K-State finishes winless Las Vegas trip",u:"https://sports.yahoo.com/mens-college-basketball/articles/kansas-state-finishes-winless-trip-005246404.html",w:"Nov 28, 2026 Michigan recap: Vice 16, Lindsay 15; Seton Hall next Dec 4",g:"News & athletics"},
+ isur:{t:"Manhattan Mercury — K-State ends season with 38-20 loss at Iowa State",u:"https://themercury.com/k_state_sports/k-state-ends-season-with-38-20-loss-at-iowa-state/article_a09f22b9-d960-4f34-b6b3-ca3486bc742b.html",w:"Nov 28, 2026 recap: K-State finishes 4-8, 1-8 Big 12; series not scheduled for 2027",g:"News & athletics"},
+ isuc:{t:"Kansas State Collegian — Cyclones rain on Farmageddon farewell",u:"https://kstatecollegian.com/2026/11/28/cyclones-rain-on-farmageddon-farewell/",w:"Nov 28, 2026 student-paper recap of the season finale",g:"News & athletics"},
+ b12cg2:{t:"Deseret News — No. 2 Utah to meet No. 11 Texas Tech in Big 12 title game",u:"https://www.deseret.com/sports/2026/11/26/texas-tech-tcu-analysis-big-12-championship-race/",w:"Nov 26, 2026: Texas Tech clinches with a Thanksgiving win over TCU; Dec 4 on ABC",g:"News & athletics"},
  fb27b:{t:"Sports Brackets — K-State 2027 opponents",u:"https://sportsbrackets.net/2026/09/03/kansas-state-wildcats-future-opponents-schedule-by-year/",w:"2027 Big 12 home and away opponents",g:"News & athletics"}
 };
 
 var NEWS = [
+ {g:"ath",date:"Nov 28, 2026",t:"Football season ends with loss in likely last Farmageddon",s:"Iowa State pulled away for a 38-20 win in Ames behind Aiden Flora's 208 rushing yards, leaving K-State 4-8 and 1-8 in the Big 12 — its worst league record since 1989 — after six straight losses. The 110-game series with Iowa State isn't on the 2027 schedule, and Collin Klein said coaches will meet with every player this week about next season.",src:"isur",by:"Manhattan Mercury"},
  {g:"ath",date:"Nov 27, 2026",t:"Michigan routs K-State as Vegas trip ends 0-3",s:"Michigan led by 17 at halftime and won 98-69, sending K-State home winless from Players Era 16 and on a four-game skid (3-5). Brock Vice had 16 points and Dez Lindsay 15 off the bench as the Cats shot just 10 of 39 from three; next up is a Dec. 4 trip to Seton Hall.",src:"michw",by:"Wichita Eagle"},
  {g:"ath",date:"Nov 26, 2026",t:"Cats push Alabama but fall on Thanksgiving night",s:"No. 15 Alabama raced to a 51-35 halftime lead and held on 104-91, though K-State outscored the Tide after the break. Brandon Rechsteiner and Brock Vice each set career highs with 27 points; the Cats (3-4) close the Las Vegas trip against Michigan on Friday.",src:"alar",by:"K-State Athletics"},
  {g:"ath",date:"Nov 24, 2026",t:"Klein plans quick roster talks after the finale",s:"Once the Iowa State game is over, the K-State staff intends to sit down with returning players right away about staying in Manhattan — ahead of the early signing period opening Dec. 2 and the transfer portal opening Jan. 2. Whether QB Avery Johnson returns is the biggest open question.",src:"ret",by:"Wichita Eagle"},
- {g:"ath",date:"Nov 24, 2026",t:"Gonzaga routs K-State in Las Vegas opener",s:"No. 22 Gonzaga built a 58-31 halftime lead and won 101-61 in the Players Era 16 opener, dropping K-State to 3-3. Dez Lindsay scored 16 for the Cats, who meet Alabama on Thanksgiving night.",src:"gzr",by:"AP via 640 WXSM"},
  {g:"sal",date:"Nov 19, 2026",t:"Salina joins new NOAA aviation pilot program",s:"K-State Salina was picked as one of three founding schools — with Florida Tech and North Dakota — for NOAA's new Cooperative Aviation Center, which gives aviation students a path into flying for the NOAA Commissioned Officer Corps, including on research and hurricane missions.",src:"noaa",by:"KSAL via K-State News"},
  {g:"sal",date:"Nov 9, 2026",t:"Salina can now test its own instrument-rating pilots",s:"The FAA granted K-State Salina self-examining authority for instrument ratings, so students can finish with an end-of-course check by campus flight instructors instead of waiting on an outside examiner — saving time and up to about $1,000 each.",src:"sal1",by:"K-State News"},
  {g:"sal",date:"Oct 19, 2026",t:"New Silicon Prairie Trailblazers scholarships",s:"K-State Salina will award $12,000 over two years to 40 incoming fall 2027 students in four emerging-tech programs (immersive systems, machine learning, robotics and uncrewed aircraft). Aviation maintenance isn't one of them.",src:"n5",by:"JC Post"},
@@ -119,9 +122,9 @@ var EVENTS = [
  {d:"2026-11-24",c:"bb",t:"Basketball vs Gonzaga",s:"Final: Gonzaga 101, K-State 61",time:"11:30 p.m. Central",place:"T-Mobile Arena, Las Vegas, NV",tv:"ESPN",info:"Players Era 16 opener. Gonzaga led 58-31 at halftime; Dez Lindsay had 16 and Brock Vice 11 for K-State, which fell to 3-3. Next: Alabama on Thanksgiving night.",src:"gzr"},
  {d:"2026-11-26",c:"bb",t:"Basketball vs No. 15 Alabama (Players Era 16)",s:"Final: Alabama 104, K-State 91",time:"8:00 p.m. Central",place:"T-Mobile Arena, Las Vegas, NV",tv:"ESPNU · Radio: K-State Sports Network",info:"Alabama led 51-35 at halftime; K-State won the second half 56-53. Brandon Rechsteiner and Brock Vice each scored a career-high 27 and Isaiah Abraham added 11. K-State fell to 3-4.",src:"alar"},
  {d:"2026-11-27",c:"bb",t:"Basketball vs No. 15 Michigan (Players Era 16)",s:"Final: Michigan 98, K-State 69",time:"4:30 p.m. Central",place:"T-Mobile Arena, Las Vegas, NV",tv:"ESPNU · Radio: K-State Sports Network",info:"Michigan led by 17 at the half. Brock Vice scored 16 with 7 rebounds and Dez Lindsay added 15; K-State hit 10 of 39 threes. The Cats went 0-3 in Las Vegas, finished eighth, and fell to 3-5 with four straight losses.",src:"mich"},
- {d:"2026-11-28",c:"fb",t:"Football at Iowa State",s:"Ames, IA · season finale · 1:00 p.m. CT · ESPN+",time:"1:00 p.m. Central (kickoff)",place:"Jack Trice Stadium, Ames, IA",tv:"ESPN+ · Radio: K-State Sports Network",info:"Farmageddon — K-State's last game of 2026. After the Arizona loss (4-7) the Cats can't reach bowl eligibility, so this is the season finale. Iowa State (5-6, 3-5 Big 12) can clinch bowl eligibility with a win and is favored by about 3.5. QB Dillon Duff is day-to-day; Blake Barnett would start if he can't play.",src:"isu5"},
+ {d:"2026-11-28",c:"fb",t:"Football at Iowa State",s:"Final: Iowa State 38, K-State 20",time:"1:00 p.m. Central (kickoff)",place:"Jack Trice Stadium, Ames, IA",tv:"ESPN+ · Radio: K-State Sports Network",info:"Season finale and likely the last Farmageddon for a while — the 110-game series isn't scheduled for 2027. Blake Barnett started at QB (14 of 18, 198 yards, TD to Jaron Tibbs) before leaving hurt; Rodney Fields Jr. ran for 140 yards including a 74-yard TD. Iowa State led 17-10 at halftime, recovered two K-State fumbles and got 208 rushing yards from Aiden Flora. K-State finished 4-8 (1-8 Big 12); Iowa State is now bowl eligible at 6-6.",src:"isur"},
  {d:"2026-12-01",c:"dl",t:"Scholarship priority date",s:"Freshman priority date for K-State scholarship consideration",info:"Applying and being admitted by Dec 1 gives the best chance at scholarships.",src:"prio"},
- {d:"2026-12-02",c:"fb",t:"Football early signing period opens",s:"K-State expected to sign about 26 recruits · transfer portal opens Jan 2",src:"ret"},
+ {d:"2026-12-02",c:"fb",t:"Football early signing period opens",s:"Early signing period runs Wed–Fri, Dec 2–4 · K-State's incoming class ranks 2nd in the Big 12 · transfer portal opens in early January",src:"isur"},
  {d:"2026-12-04",c:"bb",t:"Basketball at Seton Hall",s:"6:00 p.m. CT · truTV",time:"6:00 p.m. Central",tv:"truTV",src:"bbtv"},
  {d:"2026-12-08",c:"bb",t:"Basketball vs IU Indy",s:"8:00 p.m. CT",time:"8:00 p.m. Central",src:"mbb"},
  {d:"2026-12-11",c:"bb",t:"Basketball vs Wichita State",s:"7:30 p.m. CT · TNT/truTV · Kansas City, MO",time:"7:30 p.m. Central",place:"Kansas City, MO (neutral site)",tv:"TNT / truTV",info:"In-state matchup played in Kansas City.",src:"bbtv"},
@@ -158,14 +161,14 @@ var EVENTS = [
    The daily update fills in results, kickoff times/TV, rankings and the bowl picture. */
 var FOOTBALL = {
   season: 2026,
-  asOf: "Nov 28, 2026",
+  asOf: "Nov 29, 2026",
   coach: "Collin Klein (1st season as head coach)",
   conf: "Big 12",
-  ranking: { ap: "Not ranked (AP poll of Nov. 22)", cfp: "Not ranked (CFP rankings of Nov. 24)" },
-  confNote: "1-7 in Big 12 play after the overtime loss to Arizona, near the bottom of the conference; 4-7 overall with one game left — Saturday at Iowa State (5-6, 3-5), which needs the win to become bowl eligible. QB Dillon Duff is day-to-day.",
+  ranking: { ap: "Not ranked (AP poll of Nov. 22; next poll due Sun., Nov. 29)", cfp: "Not ranked (CFP rankings of Nov. 24)" },
+  confNote: "Season over: K-State finished 4-8 overall and 1-8 in Big 12 play, near the bottom of the conference and its worst league record since 1989. After a 4-2 start the Cats lost their last six, ending with a 38-20 loss at Iowa State on Nov. 28.",
   top25: "Big 12 teams in the Week 13 AP Top 25 (released Sun., Nov. 22): No. 2 Utah, No. 9 Texas Tech, No. 11 BYU, No. 16 Arizona — which beat K-State in overtime on Senior Day — and No. 17 Houston. In the fourth CFP rankings (Tue., Nov. 24): No. 2 Utah, No. 10 BYU, No. 11 Texas Tech, No. 16 Arizona and No. 18 Houston.",
-  titleGame: "The Big 12 Championship Game is Friday, Dec. 4, 2026 at AT&T Stadium in Arlington, Texas — the winner earns an automatic College Football Playoff bid. Unbeaten Utah has already locked up one of the two spots. K-State is out of the title race this year.",
-  bowlNote: "No bowl this year: teams need 6 wins to be bowl eligible, and at 4-7 K-State can finish no better than 5-7. The Iowa State game on Nov. 28 is the season finale. (K-State had been bowl eligible in 14 of the previous 15 seasons.)",
+  titleGame: "Set: unbeaten No. 2 Utah vs. No. 11 Texas Tech (11-1, the defending champion) on Friday, Dec. 4, 2026 at AT&T Stadium in Arlington, Texas, on ABC (kickoff time still being reported differently — check big12sports.com). Texas Tech clinched by beating TCU 48-27 on Thanksgiving. The winner earns an automatic College Football Playoff bid. K-State was not in the race.",
+  bowlNote: "No bowl this year: K-State finished 4-8, two wins short of bowl eligibility. (K-State had been bowl eligible in 14 of the previous 15 seasons.) Next up is the early signing period, Dec. 2–4.",
   bowl: "",          /* e.g. "Bowl: Liberty Bowl vs. ___ · Dec 27 · ESPN" once announced */
   games: [
     {d:"2026-09-05",opp:"Nicholls",ha:"H",res:"W",score:"71-3",tv:"ESPN+",src:"b12sch"},
@@ -179,7 +182,7 @@ var FOOTBALL = {
     {d:"2026-11-07",opp:"Oklahoma State",ha:"H",res:"L",score:"28-66",tv:"TNT / HBO Max",conf:1,src:"b12sch"},
     {d:"2026-11-14",opp:"TCU",ha:"A",res:"L",score:"10-20",time:"1:00 p.m. CT",tv:"ESPNU",place:"Amon G. Carter Stadium, Fort Worth, TX",note:"Team flew in on game morning after Friday's FAA ground stop",conf:1,src:"tcu"},
     {d:"2026-11-21",opp:"Arizona",ha:"H",res:"L",score:"28-35",time:"6:00 p.m. CT",tv:"FS1",place:"Bill Snyder Family Stadium, Manhattan, KS",note:"Overtime · Senior Day · vs. No. 19 Arizona · K-State led 28-17 in the 4th quarter",conf:1,src:"azr"},
-    {d:"2026-11-28",opp:"Iowa State",ha:"A",res:"",time:"1:00 p.m. CT",tv:"ESPN+",place:"Jack Trice Stadium, Ames, IA",note:"Farmageddon",conf:1,src:"isu"}
+    {d:"2026-11-28",opp:"Iowa State",ha:"A",res:"L",score:"20-38",time:"1:00 p.m. CT",tv:"ESPN+",place:"Jack Trice Stadium, Ames, IA",note:"Farmageddon · season finale · Fields 140 rushing yards",conf:1,src:"isur"}
   ],
   next2027: "Holden's freshman season! Home openers vs. South Dakota (Sep 4) and Georgia Southern (Sep 11) are tentative. Big 12 home games: Baylor, BYU, Cincinnati, Utah, West Virginia. Road: Arizona, UCF, Kansas, Texas Tech."
 };
