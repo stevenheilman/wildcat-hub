@@ -3,9 +3,9 @@
    This is the only file the daily update edits: dates, news, sources.
    Keep summaries in your own words; every event/news item points to a SRC key.
    ===================================================================== */
-var SITE_VERSION = "2026-11-29.1";   /* bump on every change (also in version.json) */
-var INFO_UPDATED = "Nov 29, 2026";
-var INFO_UPDATED_AT = "2026-11-29T05:24:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
+var SITE_VERSION = "2026-11-30.1";   /* bump on every change (also in version.json) */
+var INFO_UPDATED = "Nov 30, 2026";
+var INFO_UPDATED_AT = "2026-11-30T05:20:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
 
 var SRC = {
  cal:{t:"K-State 2027–2028 Academic Calendar",u:"https://www.k-state.edu/registrar/students/calendar/2027-2028%20Academic-Calendar-for-Web.pdf",w:"Fall 2027 & Spring 2028 class dates, breaks, finals and commencement",g:"Academics & calendar"},
@@ -94,14 +94,18 @@ var SRC = {
  isur:{t:"Manhattan Mercury — K-State ends season with 38-20 loss at Iowa State",u:"https://themercury.com/k_state_sports/k-state-ends-season-with-38-20-loss-at-iowa-state/article_a09f22b9-d960-4f34-b6b3-ca3486bc742b.html",w:"Nov 28, 2026 recap: K-State finishes 4-8, 1-8 Big 12; series not scheduled for 2027",g:"News & athletics"},
  isuc:{t:"Kansas State Collegian — Cyclones rain on Farmageddon farewell",u:"https://kstatecollegian.com/2026/11/28/cyclones-rain-on-farmageddon-farewell/",w:"Nov 28, 2026 student-paper recap of the season finale",g:"News & athletics"},
  b12cg2:{t:"Deseret News — No. 2 Utah to meet No. 11 Texas Tech in Big 12 title game",u:"https://www.deseret.com/sports/2026/11/26/texas-tech-tcu-analysis-big-12-championship-race/",w:"Nov 26, 2026: Texas Tech clinches with a Thanksgiving win over TCU; Dec 4 on ABC",g:"News & athletics"},
+ ap14:{t:"Salt Lake Tribune — Where Utah and BYU landed in the latest AP Top 25",u:"https://www.sltrib.com/sports/byu-cougars/2026/11/29/where-did-utah-byu-land-latest-ap/",w:"Week 14 AP poll released Sun., Nov. 29, 2026",g:"News & athletics"},
+ ap14a:{t:"Arizona Sports — Arizona moves up to No. 14 in AP Top 25",u:"https://arizonasports.com/ncaa/arizona-wildcats/uofa-football/arizona-moves-up-no-14-ap-top-25-poll-big-12-gets-4-teams-in-top-15",w:"Nov 29, 2026: Big 12 has four teams in the AP top 15",g:"News & athletics"},
+ b12cgbr:{t:"Bleacher Report — Big 12 title game matchup set; schedule and TV",u:"https://bleacherreport.com/articles/25538094-big-12-title-game-matchup-set-amid-2026-27-cfp-bracket-race-schedule-and-tv-info-revealed",w:"Nov 27, 2026: Utah vs. Texas Tech, Fri., Dec. 4, 8 p.m. ET (7 p.m. CT) on ABC",g:"News & athletics"},
+ staff:{t:"Heartland College Sports — Klein says everything is under review with K-State staff",u:"https://www.heartlandcollegesports.com/2026/11/28/collin-klein-says-everythings-under-a-microscope-when-asked-about-kansas-states-staff/",w:"Nov 28, 2026: postgame comments on evaluating the coaching staff",g:"News & athletics"},
  fb27b:{t:"Sports Brackets — K-State 2027 opponents",u:"https://sportsbrackets.net/2026/09/03/kansas-state-wildcats-future-opponents-schedule-by-year/",w:"2027 Big 12 home and away opponents",g:"News & athletics"}
 };
 
 var NEWS = [
+ {g:"ath",date:"Nov 28, 2026",t:"Klein puts his coaching staff under review",s:"Asked after the Iowa State loss about his assistants, first-year coach Collin Klein said everything in the program is being closely examined this offseason. He had already handed play-calling to offensive coordinator Sean Gleeson in early November; the early signing period opens Dec. 2.",src:"staff",by:"Heartland College Sports"},
  {g:"ath",date:"Nov 28, 2026",t:"Football season ends with loss in likely last Farmageddon",s:"Iowa State pulled away for a 38-20 win in Ames behind Aiden Flora's 208 rushing yards, leaving K-State 4-8 and 1-8 in the Big 12 — its worst league record since 1989 — after six straight losses. The 110-game series with Iowa State isn't on the 2027 schedule, and Collin Klein said coaches will meet with every player this week about next season.",src:"isur",by:"Manhattan Mercury"},
  {g:"ath",date:"Nov 27, 2026",t:"Michigan routs K-State as Vegas trip ends 0-3",s:"Michigan led by 17 at halftime and won 98-69, sending K-State home winless from Players Era 16 and on a four-game skid (3-5). Brock Vice had 16 points and Dez Lindsay 15 off the bench as the Cats shot just 10 of 39 from three; next up is a Dec. 4 trip to Seton Hall.",src:"michw",by:"Wichita Eagle"},
  {g:"ath",date:"Nov 26, 2026",t:"Cats push Alabama but fall on Thanksgiving night",s:"No. 15 Alabama raced to a 51-35 halftime lead and held on 104-91, though K-State outscored the Tide after the break. Brandon Rechsteiner and Brock Vice each set career highs with 27 points; the Cats (3-4) close the Las Vegas trip against Michigan on Friday.",src:"alar",by:"K-State Athletics"},
- {g:"ath",date:"Nov 24, 2026",t:"Klein plans quick roster talks after the finale",s:"Once the Iowa State game is over, the K-State staff intends to sit down with returning players right away about staying in Manhattan — ahead of the early signing period opening Dec. 2 and the transfer portal opening Jan. 2. Whether QB Avery Johnson returns is the biggest open question.",src:"ret",by:"Wichita Eagle"},
  {g:"sal",date:"Nov 19, 2026",t:"Salina joins new NOAA aviation pilot program",s:"K-State Salina was picked as one of three founding schools — with Florida Tech and North Dakota — for NOAA's new Cooperative Aviation Center, which gives aviation students a path into flying for the NOAA Commissioned Officer Corps, including on research and hurricane missions.",src:"noaa",by:"KSAL via K-State News"},
  {g:"sal",date:"Nov 9, 2026",t:"Salina can now test its own instrument-rating pilots",s:"The FAA granted K-State Salina self-examining authority for instrument ratings, so students can finish with an end-of-course check by campus flight instructors instead of waiting on an outside examiner — saving time and up to about $1,000 each.",src:"sal1",by:"K-State News"},
  {g:"sal",date:"Oct 19, 2026",t:"New Silicon Prairie Trailblazers scholarships",s:"K-State Salina will award $12,000 over two years to 40 incoming fall 2027 students in four emerging-tech programs (immersive systems, machine learning, robotics and uncrewed aircraft). Aviation maintenance isn't one of them.",src:"n5",by:"JC Post"},
@@ -161,13 +165,13 @@ var EVENTS = [
    The daily update fills in results, kickoff times/TV, rankings and the bowl picture. */
 var FOOTBALL = {
   season: 2026,
-  asOf: "Nov 29, 2026",
+  asOf: "Nov 30, 2026",
   coach: "Collin Klein (1st season as head coach)",
   conf: "Big 12",
-  ranking: { ap: "Not ranked (AP poll of Nov. 22; next poll due Sun., Nov. 29)", cfp: "Not ranked (CFP rankings of Nov. 24)" },
+  ranking: { ap: "Not ranked and no votes (Week 14 AP poll, Nov. 29)", cfp: "Not ranked (CFP rankings of Nov. 24; next release Tue., Dec. 1)" },
   confNote: "Season over: K-State finished 4-8 overall and 1-8 in Big 12 play, near the bottom of the conference and its worst league record since 1989. After a 4-2 start the Cats lost their last six, ending with a 38-20 loss at Iowa State on Nov. 28.",
-  top25: "Big 12 teams in the Week 13 AP Top 25 (released Sun., Nov. 22): No. 2 Utah, No. 9 Texas Tech, No. 11 BYU, No. 16 Arizona — which beat K-State in overtime on Senior Day — and No. 17 Houston. In the fourth CFP rankings (Tue., Nov. 24): No. 2 Utah, No. 10 BYU, No. 11 Texas Tech, No. 16 Arizona and No. 18 Houston.",
-  titleGame: "Set: unbeaten No. 2 Utah vs. No. 11 Texas Tech (11-1, the defending champion) on Friday, Dec. 4, 2026 at AT&T Stadium in Arlington, Texas, on ABC (kickoff time still being reported differently — check big12sports.com). Texas Tech clinched by beating TCU 48-27 on Thanksgiving. The winner earns an automatic College Football Playoff bid. K-State was not in the race.",
+  top25: "Big 12 teams in the Week 14 AP Top 25 (released Sun., Nov. 29): No. 2 Utah (12-0), No. 8 Texas Tech, No. 9 BYU, No. 14 Arizona — which beat K-State in overtime on Senior Day — and No. 16 Houston. Oklahoma State picked up a few votes. In the fourth CFP rankings (Tue., Nov. 24): No. 2 Utah, No. 10 BYU, No. 11 Texas Tech, No. 16 Arizona and No. 18 Houston.",
+  titleGame: "Set: unbeaten No. 2 Utah (12-0) vs. No. 8 Texas Tech (11-1, the defending champion) on Friday, Dec. 4, 2026 at 7:00 p.m. CT (8 p.m. ET) on ABC, at AT&T Stadium in Arlington, Texas. Texas Tech clinched by beating TCU 48-27 on Thanksgiving. The winner earns an automatic College Football Playoff bid. K-State was not in the race.",
   bowlNote: "No bowl this year: K-State finished 4-8, two wins short of bowl eligibility. (K-State had been bowl eligible in 14 of the previous 15 seasons.) Next up is the early signing period, Dec. 2–4.",
   bowl: "",          /* e.g. "Bowl: Liberty Bowl vs. ___ · Dec 27 · ESPN" once announced */
   games: [
