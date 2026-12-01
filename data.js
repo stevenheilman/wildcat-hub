@@ -3,9 +3,9 @@
    This is the only file the daily update edits: dates, news, sources.
    Keep summaries in your own words; every event/news item points to a SRC key.
    ===================================================================== */
-var SITE_VERSION = "2026-11-30.1";   /* bump on every change (also in version.json) */
-var INFO_UPDATED = "Nov 30, 2026";
-var INFO_UPDATED_AT = "2026-11-30T05:20:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
+var SITE_VERSION = "2026-12-01.1";   /* bump on every change (also in version.json) */
+var INFO_UPDATED = "Dec 1, 2026";
+var INFO_UPDATED_AT = "2026-12-01T05:24:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
 
 var SRC = {
  cal:{t:"K-State 2027–2028 Academic Calendar",u:"https://www.k-state.edu/registrar/students/calendar/2027-2028%20Academic-Calendar-for-Web.pdf",w:"Fall 2027 & Spring 2028 class dates, breaks, finals and commencement",g:"Academics & calendar"},
@@ -165,7 +165,7 @@ var EVENTS = [
    The daily update fills in results, kickoff times/TV, rankings and the bowl picture. */
 var FOOTBALL = {
   season: 2026,
-  asOf: "Nov 30, 2026",
+  asOf: "Dec 1, 2026",
   coach: "Collin Klein (1st season as head coach)",
   conf: "Big 12",
   ranking: { ap: "Not ranked and no votes (Week 14 AP poll, Nov. 29)", cfp: "Not ranked (CFP rankings of Nov. 24; next release Tue., Dec. 1)" },
