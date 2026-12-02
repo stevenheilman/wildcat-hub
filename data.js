@@ -3,9 +3,9 @@
    This is the only file the daily update edits: dates, news, sources.
    Keep summaries in your own words; every event/news item points to a SRC key.
    ===================================================================== */
-var SITE_VERSION = "2026-12-01.1";   /* bump on every change (also in version.json) */
-var INFO_UPDATED = "Dec 1, 2026";
-var INFO_UPDATED_AT = "2026-12-01T05:24:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
+var SITE_VERSION = "2026-12-02.1";   /* bump on every change (also in version.json) */
+var INFO_UPDATED = "Dec 2, 2026";
+var INFO_UPDATED_AT = "2026-12-02T05:29:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
 
 var SRC = {
  cal:{t:"K-State 2027–2028 Academic Calendar",u:"https://www.k-state.edu/registrar/students/calendar/2027-2028%20Academic-Calendar-for-Web.pdf",w:"Fall 2027 & Spring 2028 class dates, breaks, finals and commencement",g:"Academics & calendar"},
@@ -98,20 +98,26 @@ var SRC = {
  ap14a:{t:"Arizona Sports — Arizona moves up to No. 14 in AP Top 25",u:"https://arizonasports.com/ncaa/arizona-wildcats/uofa-football/arizona-moves-up-no-14-ap-top-25-poll-big-12-gets-4-teams-in-top-15",w:"Nov 29, 2026: Big 12 has four teams in the AP top 15",g:"News & athletics"},
  b12cgbr:{t:"Bleacher Report — Big 12 title game matchup set; schedule and TV",u:"https://bleacherreport.com/articles/25538094-big-12-title-game-matchup-set-amid-2026-27-cfp-bracket-race-schedule-and-tv-info-revealed",w:"Nov 27, 2026: Utah vs. Texas Tech, Fri., Dec. 4, 8 p.m. ET (7 p.m. CT) on ABC",g:"News & athletics"},
  staff:{t:"Heartland College Sports — Klein says everything is under review with K-State staff",u:"https://www.heartlandcollegesports.com/2026/11/28/collin-klein-says-everythings-under-a-microscope-when-asked-about-kansas-states-staff/",w:"Nov 28, 2026: postgame comments on evaluating the coaching staff",g:"News & athletics"},
+ cfp5:{t:"NCAA.com — Fifth College Football Playoff rankings of 2026",u:"https://www.ncaa.com/news/football/article/2026-12-01/alabama-falls-iowa-rises-penultimate-college-football-playoff-rankings-2026",w:"CFP Top 25 released Dec 1, 2026 (fifth of six)",g:"News & athletics"},
+ ttcg:{t:"Texas Tech Athletics — Red Raiders jump to No. 9 in penultimate CFP rankings",u:"https://texastech.com/news/2026/12/1/football-red-raiders-move-up-in-penultimate-cfp-rankings",w:"Dec 1, 2026: Big 12 title game vs. Utah, Fri. 7 p.m. on ABC at AT&T Stadium",g:"News & athletics"},
+ mkt:{t:"News Minimalist (Kansas City Star) — Klein aims to 'beat the market' in roster rebuild",u:"https://www.newsminimalist.com/articles/k-states-klein-aims-to-beat-the-market-in-rebuilding-roster-after-4-8-season-5f2c2181",w:"Nov 30, 2026: 15 seniors leaving, 29 expected signees, class rank",g:"News & athletics"},
+ garmin:{t:"K-State News — K-State Salina, Garmin, Kao Family Foundation invest in aviation workforce",u:"https://www.k-state.edu/news/articles/2026/11/salina-garmin-kao-family-foundation-aviation-technician-workforce.html",w:"Nov 30, 2026: ~$600,000 gift for an aviation technician training site in Johnson County",g:"Holden's degree"},
+ wpt:{t:"K-State News — Unplugged potential (Salina wireless charging patent)",u:"https://www.k-state.edu/news/articles/2026/12/saeed-khan-chad-bailey-wireless-charging-electric-car-aircraft.html",w:"Dec 2, 2026: K-State Salina faculty research",g:"News & athletics"},
+ den:{t:"K-State News — Creativity unleashed (DEN 161 first-year engineering)",u:"https://www.k-state.edu/news/articles/2026/12/den-161-first-year-engineering.html",w:"Dec 1, 2026: hands-on first-year engineering course",g:"News & athletics"},
  fb27b:{t:"Sports Brackets — K-State 2027 opponents",u:"https://sportsbrackets.net/2026/09/03/kansas-state-wildcats-future-opponents-schedule-by-year/",w:"2027 Big 12 home and away opponents",g:"News & athletics"}
 };
 
 var NEWS = [
+ {g:"ath",date:"Nov 30, 2026",t:"Klein plans a big roster reset after 4-8 season",s:"With 15 fifth-year seniors leaving, Collin Klein said K-State must out-develop and out-retain other programs, and he expects to sign 29 recruits in the early signing period that opens Dec. 2. On3 ranks the incoming class second in the Big 12 and 34th nationally.",src:"mkt",by:"Kansas City Star (via News Minimalist)"},
  {g:"ath",date:"Nov 28, 2026",t:"Klein puts his coaching staff under review",s:"Asked after the Iowa State loss about his assistants, first-year coach Collin Klein said everything in the program is being closely examined this offseason. He had already handed play-calling to offensive coordinator Sean Gleeson in early November; the early signing period opens Dec. 2.",src:"staff",by:"Heartland College Sports"},
  {g:"ath",date:"Nov 28, 2026",t:"Football season ends with loss in likely last Farmageddon",s:"Iowa State pulled away for a 38-20 win in Ames behind Aiden Flora's 208 rushing yards, leaving K-State 4-8 and 1-8 in the Big 12 — its worst league record since 1989 — after six straight losses. The 110-game series with Iowa State isn't on the 2027 schedule, and Collin Klein said coaches will meet with every player this week about next season.",src:"isur",by:"Manhattan Mercury"},
  {g:"ath",date:"Nov 27, 2026",t:"Michigan routs K-State as Vegas trip ends 0-3",s:"Michigan led by 17 at halftime and won 98-69, sending K-State home winless from Players Era 16 and on a four-game skid (3-5). Brock Vice had 16 points and Dez Lindsay 15 off the bench as the Cats shot just 10 of 39 from three; next up is a Dec. 4 trip to Seton Hall.",src:"michw",by:"Wichita Eagle"},
- {g:"ath",date:"Nov 26, 2026",t:"Cats push Alabama but fall on Thanksgiving night",s:"No. 15 Alabama raced to a 51-35 halftime lead and held on 104-91, though K-State outscored the Tide after the break. Brandon Rechsteiner and Brock Vice each set career highs with 27 points; the Cats (3-4) close the Las Vegas trip against Michigan on Friday.",src:"alar",by:"K-State Athletics"},
+ {g:"sal",date:"Dec 2, 2026",t:"Salina professors patent safer wireless charging",s:"Engineering technology professor Saeed Khan and robotics instructor Chad Bailey patented an antenna system that can wirelessly charge anything from electric cars to aircraft while keeping the electromagnetic field tightly contained. They are working toward commercializing it, including for charging aircraft at vertiports.",src:"wpt",by:"K-State News"},
+ {g:"sal",date:"Nov 30, 2026",t:"Garmin gift expands Salina aviation technician training",s:"Garmin and the Kao Family Foundation are giving about $600,000 in cash and avionics equipment to help K-State Salina open an aviation-focused training site in south Johnson County, aimed at growing the aviation maintenance and avionics workforce in the Kansas City area. Campus leaders said more is coming.",src:"garmin",by:"K-State News"},
  {g:"sal",date:"Nov 19, 2026",t:"Salina joins new NOAA aviation pilot program",s:"K-State Salina was picked as one of three founding schools — with Florida Tech and North Dakota — for NOAA's new Cooperative Aviation Center, which gives aviation students a path into flying for the NOAA Commissioned Officer Corps, including on research and hurricane missions.",src:"noaa",by:"KSAL via K-State News"},
- {g:"sal",date:"Nov 9, 2026",t:"Salina can now test its own instrument-rating pilots",s:"The FAA granted K-State Salina self-examining authority for instrument ratings, so students can finish with an end-of-course check by campus flight instructors instead of waiting on an outside examiner — saving time and up to about $1,000 each.",src:"sal1",by:"K-State News"},
- {g:"sal",date:"Oct 19, 2026",t:"New Silicon Prairie Trailblazers scholarships",s:"K-State Salina will award $12,000 over two years to 40 incoming fall 2027 students in four emerging-tech programs (immersive systems, machine learning, robotics and uncrewed aircraft). Aviation maintenance isn't one of them.",src:"n5",by:"JC Post"},
+ {g:"man",date:"Dec 1, 2026",t:"First-year engineers build real prototypes",s:"The DEN 161 Engineering Problem Solving course puts nearly 600 first-year students a year into small teams that design, build and test a project — from bridges and wind turbines to space missions — over the semester, helping them explore engineering fields before picking a major.",src:"den",by:"K-State News"},
  {g:"man",date:"Nov 18, 2026",t:"Former ag dean Marc Johnson named interim president",s:"The Board of Regents chose Marc Johnson — K-State's agriculture dean from 1992 to 2003 and later president of the University of Nevada — to lead K-State on an interim basis starting Jan. 11, 2027, when President Linton leaves. The search for a permanent president begins Dec. 1.",src:"intp",by:"Kansas State Collegian"},
  {g:"man",date:"Nov 13, 2026",t:"Help pick the book incoming students will read",s:"K-State First Book named three finalists for its 2027 common read — the shared book new students discuss when they arrive — and is taking feedback through Dec. 1. The finalists are Firekeeper's Daughter, The Art Thieves and Remarkably Bright Creatures.",src:"ksfb",by:"K-State News"},
- {g:"man",date:"Nov 13, 2026",t:"Record freshman turnout at the career fair",s:"Close to 3,700 students met with 461 employers at the three-day All-University Career Fair in Bramlage Coliseum, including a record of nearly 1,000 first-year students.",src:"cfair",by:"K-State News"},
 ];
 
 /* d=date, c=category, t=title, s=subtitle, time, place, tv, info (extra details), src=SRC key, star */
@@ -165,14 +171,14 @@ var EVENTS = [
    The daily update fills in results, kickoff times/TV, rankings and the bowl picture. */
 var FOOTBALL = {
   season: 2026,
-  asOf: "Dec 1, 2026",
+  asOf: "Dec 2, 2026",
   coach: "Collin Klein (1st season as head coach)",
   conf: "Big 12",
-  ranking: { ap: "Not ranked and no votes (Week 14 AP poll, Nov. 29)", cfp: "Not ranked (CFP rankings of Nov. 24; next release Tue., Dec. 1)" },
+  ranking: { ap: "Not ranked and no votes (Week 14 AP poll, Nov. 29)", cfp: "Not ranked (fifth CFP rankings, Tue., Dec. 1; final rankings come after championship weekend)" },
   confNote: "Season over: K-State finished 4-8 overall and 1-8 in Big 12 play, near the bottom of the conference and its worst league record since 1989. After a 4-2 start the Cats lost their last six, ending with a 38-20 loss at Iowa State on Nov. 28.",
-  top25: "Big 12 teams in the Week 14 AP Top 25 (released Sun., Nov. 29): No. 2 Utah (12-0), No. 8 Texas Tech, No. 9 BYU, No. 14 Arizona — which beat K-State in overtime on Senior Day — and No. 16 Houston. Oklahoma State picked up a few votes. In the fourth CFP rankings (Tue., Nov. 24): No. 2 Utah, No. 10 BYU, No. 11 Texas Tech, No. 16 Arizona and No. 18 Houston.",
-  titleGame: "Set: unbeaten No. 2 Utah (12-0) vs. No. 8 Texas Tech (11-1, the defending champion) on Friday, Dec. 4, 2026 at 7:00 p.m. CT (8 p.m. ET) on ABC, at AT&T Stadium in Arlington, Texas. Texas Tech clinched by beating TCU 48-27 on Thanksgiving. The winner earns an automatic College Football Playoff bid. K-State was not in the race.",
-  bowlNote: "No bowl this year: K-State finished 4-8, two wins short of bowl eligibility. (K-State had been bowl eligible in 14 of the previous 15 seasons.) Next up is the early signing period, Dec. 2–4.",
+  top25: "Big 12 teams in the Week 14 AP Top 25 (released Sun., Nov. 29): No. 2 Utah (12-0), No. 8 Texas Tech, No. 9 BYU, No. 14 Arizona — which beat K-State in overtime on Senior Day — and No. 16 Houston. Oklahoma State picked up a few votes. In the fifth CFP rankings (Tue., Dec. 1): No. 2 Utah, No. 8 BYU, No. 9 Texas Tech, No. 16 Arizona and No. 18 Houston.",
+  titleGame: "Set: unbeaten Utah (12-0; No. 2 AP and CFP) vs. Texas Tech (No. 8 AP, No. 9 CFP ; 11-1, the defending champion) on Friday, Dec. 4, 2026 at 7:00 p.m. CT (8 p.m. ET) on ABC, at AT&T Stadium in Arlington, Texas. Texas Tech clinched by beating TCU 48-27 on Thanksgiving. The winner earns an automatic College Football Playoff bid. K-State was not in the race.",
+  bowlNote: "No bowl this year: K-State finished 4-8, two wins short of bowl eligibility. (K-State had been bowl eligible in 14 of the previous 15 seasons.) The early signing period runs Dec. 2–4; Klein expects to add 29 recruits while 15 fifth-year seniors move on.",
   bowl: "",          /* e.g. "Bowl: Liberty Bowl vs. ___ · Dec 27 · ESPN" once announced */
   games: [
     {d:"2026-09-05",opp:"Nicholls",ha:"H",res:"W",score:"71-3",tv:"ESPN+",src:"b12sch"},
