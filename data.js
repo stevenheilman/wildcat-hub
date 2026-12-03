@@ -3,9 +3,9 @@
    This is the only file the daily update edits: dates, news, sources.
    Keep summaries in your own words; every event/news item points to a SRC key.
    ===================================================================== */
-var SITE_VERSION = "2026-12-02.1";   /* bump on every change (also in version.json) */
-var INFO_UPDATED = "Dec 2, 2026";
-var INFO_UPDATED_AT = "2026-12-02T05:29:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
+var SITE_VERSION = "2026-12-03.1";   /* bump on every change (also in version.json) */
+var INFO_UPDATED = "Dec 3, 2026";
+var INFO_UPDATED_AT = "2026-12-03T05:18:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
 
 var SRC = {
  cal:{t:"K-State 2027–2028 Academic Calendar",u:"https://www.k-state.edu/registrar/students/calendar/2027-2028%20Academic-Calendar-for-Web.pdf",w:"Fall 2027 & Spring 2028 class dates, breaks, finals and commencement",g:"Academics & calendar"},
@@ -104,20 +104,24 @@ var SRC = {
  garmin:{t:"K-State News — K-State Salina, Garmin, Kao Family Foundation invest in aviation workforce",u:"https://www.k-state.edu/news/articles/2026/11/salina-garmin-kao-family-foundation-aviation-technician-workforce.html",w:"Nov 30, 2026: ~$600,000 gift for an aviation technician training site in Johnson County",g:"Holden's degree"},
  wpt:{t:"K-State News — Unplugged potential (Salina wireless charging patent)",u:"https://www.k-state.edu/news/articles/2026/12/saeed-khan-chad-bailey-wireless-charging-electric-car-aircraft.html",w:"Dec 2, 2026: K-State Salina faculty research",g:"News & athletics"},
  den:{t:"K-State News — Creativity unleashed (DEN 161 first-year engineering)",u:"https://www.k-state.edu/news/articles/2026/12/den-161-first-year-engineering.html",w:"Dec 1, 2026: hands-on first-year engineering course",g:"News & athletics"},
+ sign:{t:"Salina Post (K-State Athletics release) — K-State welcomes 30 players for 2027",u:"https://salinapost.com/posts/4a6dcdbf-1bde-4b94-9ec8-7cdfb66fcd6f",w:"Dec 2, 2026: early signing day class, states, rankings, Klein comments",g:"News & athletics"},
+ money:{t:"Topeka Capital-Journal via Yahoo Sports — Will K-State football have the money to compete in 2027?",u:"https://sports.yahoo.com/college-football/articles/kansas-state-football-money-compete-185225534.html",w:"Dec 2, 2026: Big 12 spending and Klein's comments",g:"News & athletics"},
+ grad:{t:"Manhattan Mercury (K-State News) — Wildcats to cross the commencement stage",u:"https://themercury.com/news/wildcats-to-cross-the-commencement-stage/article_3621f3ac-833b-4875-82e0-84576266ea8d.html",w:"Dec 1, 2026: fall 2026 ceremonies Dec 11–12, including K-State Salina",g:"News & athletics"},
+ espnbb:{t:"ESPN — Kansas State 2026-27 men's basketball schedule",u:"https://www.espn.com/mens-college-basketball/team/schedule/_/id/2306/kansas-state-wildcats",w:"Upcoming tip times (listed in Eastern) and TV",g:"News & athletics"},
  fb27b:{t:"Sports Brackets — K-State 2027 opponents",u:"https://sportsbrackets.net/2026/09/03/kansas-state-wildcats-future-opponents-schedule-by-year/",w:"2027 Big 12 home and away opponents",g:"News & athletics"}
 };
 
 var NEWS = [
- {g:"ath",date:"Nov 30, 2026",t:"Klein plans a big roster reset after 4-8 season",s:"With 15 fifth-year seniors leaving, Collin Klein said K-State must out-develop and out-retain other programs, and he expects to sign 29 recruits in the early signing period that opens Dec. 2. On3 ranks the incoming class second in the Big 12 and 34th nationally.",src:"mkt",by:"Kansas City Star (via News Minimalist)"},
- {g:"ath",date:"Nov 28, 2026",t:"Klein puts his coaching staff under review",s:"Asked after the Iowa State loss about his assistants, first-year coach Collin Klein said everything in the program is being closely examined this offseason. He had already handed play-calling to offensive coordinator Sean Gleeson in early November; the early signing period opens Dec. 2.",src:"staff",by:"Heartland College Sports"},
+ {g:"ath",date:"Dec 2, 2026",t:"K-State signs 30 in early signing period",s:"K-State's biggest signing class since 2013 includes 28 high schoolers and two junior-college players from 11 states, led by nine Texans; 27 are expected to enroll in January for spring practice. 247Sports ranks it 28th nationally and Rivals 33rd — both second in the Big 12.",src:"sign",by:"K-State Athletics via Salina Post"},
+ {g:"ath",date:"Dec 2, 2026",t:"Klein says K-State is closing the money gap",s:"With Big 12 football budgets climbing, Collin Klein said K-State has made big strides toward competing financially and expects league spending to jump again in 2027. A September report put K-State sixth in the conference in football spending.",src:"money",by:"Topeka Capital-Journal"},
  {g:"ath",date:"Nov 28, 2026",t:"Football season ends with loss in likely last Farmageddon",s:"Iowa State pulled away for a 38-20 win in Ames behind Aiden Flora's 208 rushing yards, leaving K-State 4-8 and 1-8 in the Big 12 — its worst league record since 1989 — after six straight losses. The 110-game series with Iowa State isn't on the 2027 schedule, and Collin Klein said coaches will meet with every player this week about next season.",src:"isur",by:"Manhattan Mercury"},
  {g:"ath",date:"Nov 27, 2026",t:"Michigan routs K-State as Vegas trip ends 0-3",s:"Michigan led by 17 at halftime and won 98-69, sending K-State home winless from Players Era 16 and on a four-game skid (3-5). Brock Vice had 16 points and Dez Lindsay 15 off the bench as the Cats shot just 10 of 39 from three; next up is a Dec. 4 trip to Seton Hall.",src:"michw",by:"Wichita Eagle"},
  {g:"sal",date:"Dec 2, 2026",t:"Salina professors patent safer wireless charging",s:"Engineering technology professor Saeed Khan and robotics instructor Chad Bailey patented an antenna system that can wirelessly charge anything from electric cars to aircraft while keeping the electromagnetic field tightly contained. They are working toward commercializing it, including for charging aircraft at vertiports.",src:"wpt",by:"K-State News"},
  {g:"sal",date:"Nov 30, 2026",t:"Garmin gift expands Salina aviation technician training",s:"Garmin and the Kao Family Foundation are giving about $600,000 in cash and avionics equipment to help K-State Salina open an aviation-focused training site in south Johnson County, aimed at growing the aviation maintenance and avionics workforce in the Kansas City area. Campus leaders said more is coming.",src:"garmin",by:"K-State News"},
  {g:"sal",date:"Nov 19, 2026",t:"Salina joins new NOAA aviation pilot program",s:"K-State Salina was picked as one of three founding schools — with Florida Tech and North Dakota — for NOAA's new Cooperative Aviation Center, which gives aviation students a path into flying for the NOAA Commissioned Officer Corps, including on research and hurricane missions.",src:"noaa",by:"KSAL via K-State News"},
+ {g:"man",date:"Dec 1, 2026",t:"More than 1,200 graduates to be honored Dec. 11–12",s:"K-State will award over 1,200 fall degrees — about 850 of them bachelor's — at ceremonies in Manhattan and Salina. The Salina campus ceremony is Friday, Dec. 11 at 7 p.m. in the Student Life Center, with the Kansas Aviation Museum's CEO as speaker.",src:"grad",by:"K-State News via Manhattan Mercury"},
  {g:"man",date:"Dec 1, 2026",t:"First-year engineers build real prototypes",s:"The DEN 161 Engineering Problem Solving course puts nearly 600 first-year students a year into small teams that design, build and test a project — from bridges and wind turbines to space missions — over the semester, helping them explore engineering fields before picking a major.",src:"den",by:"K-State News"},
  {g:"man",date:"Nov 18, 2026",t:"Former ag dean Marc Johnson named interim president",s:"The Board of Regents chose Marc Johnson — K-State's agriculture dean from 1992 to 2003 and later president of the University of Nevada — to lead K-State on an interim basis starting Jan. 11, 2027, when President Linton leaves. The search for a permanent president begins Dec. 1.",src:"intp",by:"Kansas State Collegian"},
- {g:"man",date:"Nov 13, 2026",t:"Help pick the book incoming students will read",s:"K-State First Book named three finalists for its 2027 common read — the shared book new students discuss when they arrive — and is taking feedback through Dec. 1. The finalists are Firekeeper's Daughter, The Art Thieves and Remarkably Bright Creatures.",src:"ksfb",by:"K-State News"},
 ];
 
 /* d=date, c=category, t=title, s=subtitle, time, place, tv, info (extra details), src=SRC key, star */
@@ -134,14 +138,20 @@ var EVENTS = [
  {d:"2026-11-27",c:"bb",t:"Basketball vs No. 15 Michigan (Players Era 16)",s:"Final: Michigan 98, K-State 69",time:"4:30 p.m. Central",place:"T-Mobile Arena, Las Vegas, NV",tv:"ESPNU · Radio: K-State Sports Network",info:"Michigan led by 17 at the half. Brock Vice scored 16 with 7 rebounds and Dez Lindsay added 15; K-State hit 10 of 39 threes. The Cats went 0-3 in Las Vegas, finished eighth, and fell to 3-5 with four straight losses.",src:"mich"},
  {d:"2026-11-28",c:"fb",t:"Football at Iowa State",s:"Final: Iowa State 38, K-State 20",time:"1:00 p.m. Central (kickoff)",place:"Jack Trice Stadium, Ames, IA",tv:"ESPN+ · Radio: K-State Sports Network",info:"Season finale and likely the last Farmageddon for a while — the 110-game series isn't scheduled for 2027. Blake Barnett started at QB (14 of 18, 198 yards, TD to Jaron Tibbs) before leaving hurt; Rodney Fields Jr. ran for 140 yards including a 74-yard TD. Iowa State led 17-10 at halftime, recovered two K-State fumbles and got 208 rushing yards from Aiden Flora. K-State finished 4-8 (1-8 Big 12); Iowa State is now bowl eligible at 6-6.",src:"isur"},
  {d:"2026-12-01",c:"dl",t:"Scholarship priority date",s:"Freshman priority date for K-State scholarship consideration",info:"Applying and being admitted by Dec 1 gives the best chance at scholarships.",src:"prio"},
- {d:"2026-12-02",c:"fb",t:"Football early signing period opens",s:"Early signing period runs Wed–Fri, Dec 2–4 · K-State's incoming class ranks 2nd in the Big 12 · transfer portal opens in early January",src:"isur"},
- {d:"2026-12-04",c:"bb",t:"Basketball at Seton Hall",s:"6:00 p.m. CT · truTV",time:"6:00 p.m. Central",tv:"truTV",src:"bbtv"},
- {d:"2026-12-08",c:"bb",t:"Basketball vs IU Indy",s:"8:00 p.m. CT",time:"8:00 p.m. Central",src:"mbb"},
- {d:"2026-12-11",c:"bb",t:"Basketball vs Wichita State",s:"7:30 p.m. CT · TNT/truTV · Kansas City, MO",time:"7:30 p.m. Central",place:"Kansas City, MO (neutral site)",tv:"TNT / truTV",info:"In-state matchup played in Kansas City.",src:"bbtv"},
+ {d:"2026-12-02",c:"fb",t:"Football early signing period opens",s:"K-State signed 30 players on Dec. 2 (28 high school, 2 junior college) · class ranks 2nd in the Big 12 · transfer portal opens in early January",src:"sign"},
+ {d:"2026-12-04",c:"bb",t:"Basketball at Seton Hall",s:"6:00 p.m. CT · truTV · Newark, NJ",time:"6:00 p.m. Central",place:"Prudential Center, Newark, NJ",tv:"truTV",info:"K-State (3-5) tries to end a four-game skid after going 0-3 in Las Vegas.",src:"bbtv"},
+ {d:"2026-12-08",c:"bb",t:"Basketball vs IU Indy",s:"8:00 p.m. CT · ESPN+",time:"8:00 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"ESPN+",src:"espnbb"},
+ {d:"2026-12-11",c:"ac",t:"K-State Salina fall commencement",s:"7:00 p.m. · Student Life Center, Salina",time:"7:00 p.m. Central",place:"Student Life Center, K-State Salina",info:"Ceremony for the Salina campus's fall 2026 graduates; speaker is the president and CEO of the Kansas Aviation Museum.",src:"grad"},
+ {d:"2026-12-11",c:"bb",t:"Basketball vs Wichita State",s:"7:30 p.m. CT · TNT/truTV · Kansas City, MO",time:"7:30 p.m. Central",place:"T-Mobile Center, Kansas City, MO (neutral site)",tv:"TNT / truTV",info:"In-state matchup played in Kansas City.",src:"bbtv"},
+ {d:"2026-12-18",c:"bb",t:"Basketball vs Little Rock",s:"7:00 p.m. CT · ESPN+",time:"7:00 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"ESPN+",src:"espnbb"},
+ {d:"2026-12-21",c:"bb",t:"Basketball vs Lindenwood",s:"7:00 p.m. CT · ESPN+",time:"7:00 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"ESPN+",src:"espnbb"},
+ {d:"2026-12-29",c:"bb",t:"Basketball vs Omaha",s:"7:00 p.m. CT · ESPN+ · final non-conference game",time:"7:00 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"ESPN+",src:"espnbb"},
  {d:"2027-01-02",c:"bb",t:"Basketball at Baylor — Big 12 opener",s:"Waco, TX · 11:00 a.m. CT",time:"11:00 a.m. Central",place:"Waco, TX",src:"alar"},
  {d:"2026-12-01",c:"ac",t:"K-State First Book feedback due",s:"Weigh in on the three finalists for the 2027 common read for new students",src:"ksfb"},
  {d:"2026-12-15",c:"dl",t:"Competitive scholarship applications due",s:"Supplemental applications for incoming domestic freshmen",src:"compdl"},
  {d:"2027-01-05",c:"bb",t:"Basketball vs Houston — Big 12 home opener",s:"7:30 p.m. CT · FS1 · Bramlage Coliseum",time:"7:30 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"FS1",src:"bbtv"},
+ {d:"2027-01-09",c:"bb",t:"Basketball vs Arizona",s:"11:00 a.m. CT · CBS · Bramlage Coliseum",time:"11:00 a.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"CBS",src:"espnbb"},
+ {d:"2027-01-12",c:"bb",t:"Basketball at West Virginia",s:"7:30 p.m. CT · CBS Sports Network · Morgantown, WV",time:"7:30 p.m. Central",place:"Hope Coliseum, Morgantown, WV",tv:"CBS Sports Network",src:"espnbb"},
  {d:"2027-01-23",c:"bb",t:"Basketball vs Kansas",s:"Bramlage Coliseum, Manhattan · Sunflower Showdown · FOX",time:"11:00 a.m. or 7:00 p.m. Central (to be finalized)",place:"Bramlage Coliseum, Manhattan, KS",tv:"FOX",src:"bbtv"},
  {d:"2027-02-01",c:"dl",t:"K-State Scholarship Network (KSN) deadline",s:"Incoming freshmen apply by Feb 1 for college & departmental scholarships",src:"ksn"},
  {d:"2027-02-27",c:"bb",t:"Basketball at Kansas",s:"Allen Fieldhouse, Lawrence · 1:00 p.m. CT · ESPN/ESPN2",time:"1:00 p.m. Central",place:"Allen Fieldhouse, Lawrence, KS",tv:"ESPN or ESPN2",src:"bbtv"},
@@ -171,14 +181,14 @@ var EVENTS = [
    The daily update fills in results, kickoff times/TV, rankings and the bowl picture. */
 var FOOTBALL = {
   season: 2026,
-  asOf: "Dec 2, 2026",
+  asOf: "Dec 3, 2026",
   coach: "Collin Klein (1st season as head coach)",
   conf: "Big 12",
   ranking: { ap: "Not ranked and no votes (Week 14 AP poll, Nov. 29)", cfp: "Not ranked (fifth CFP rankings, Tue., Dec. 1; final rankings come after championship weekend)" },
   confNote: "Season over: K-State finished 4-8 overall and 1-8 in Big 12 play, near the bottom of the conference and its worst league record since 1989. After a 4-2 start the Cats lost their last six, ending with a 38-20 loss at Iowa State on Nov. 28.",
   top25: "Big 12 teams in the Week 14 AP Top 25 (released Sun., Nov. 29): No. 2 Utah (12-0), No. 8 Texas Tech, No. 9 BYU, No. 14 Arizona — which beat K-State in overtime on Senior Day — and No. 16 Houston. Oklahoma State picked up a few votes. In the fifth CFP rankings (Tue., Dec. 1): No. 2 Utah, No. 8 BYU, No. 9 Texas Tech, No. 16 Arizona and No. 18 Houston.",
-  titleGame: "Set: unbeaten Utah (12-0; No. 2 AP and CFP) vs. Texas Tech (No. 8 AP, No. 9 CFP ; 11-1, the defending champion) on Friday, Dec. 4, 2026 at 7:00 p.m. CT (8 p.m. ET) on ABC, at AT&T Stadium in Arlington, Texas. Texas Tech clinched by beating TCU 48-27 on Thanksgiving. The winner earns an automatic College Football Playoff bid. K-State was not in the race.",
-  bowlNote: "No bowl this year: K-State finished 4-8, two wins short of bowl eligibility. (K-State had been bowl eligible in 14 of the previous 15 seasons.) The early signing period runs Dec. 2–4; Klein expects to add 29 recruits while 15 fifth-year seniors move on.",
+  titleGame: "Set: unbeaten Utah (12-0; No. 2 AP and CFP) vs. Texas Tech (No. 8 AP, No. 9 CFP; 11-1, the defending champion) on Friday, Dec. 4, 2026 at 7:00 p.m. CT (8 p.m. ET) on ABC, at AT&T Stadium in Arlington, Texas. Texas Tech clinched by beating TCU 48-27 on Thanksgiving. The winner earns an automatic College Football Playoff bid. K-State was not in the race.",
+  bowlNote: "No bowl this year: K-State finished 4-8, two wins short of bowl eligibility. (K-State had been bowl eligible in 14 of the previous 15 seasons.) On Dec. 2 K-State signed 30 players for 2027 — its largest class since 2013, ranked second in the Big 12 by 247Sports and Rivals — while 15 fifth-year seniors move on.",
   bowl: "",          /* e.g. "Bowl: Liberty Bowl vs. ___ · Dec 27 · ESPN" once announced */
   games: [
     {d:"2026-09-05",opp:"Nicholls",ha:"H",res:"W",score:"71-3",tv:"ESPN+",src:"b12sch"},
