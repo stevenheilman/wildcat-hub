@@ -3,9 +3,9 @@
    This is the only file the daily update edits: dates, news, sources.
    Keep summaries in your own words; every event/news item points to a SRC key.
    ===================================================================== */
-var SITE_VERSION = "2026-12-05.1";   /* bump on every change (also in version.json) */
-var INFO_UPDATED = "Dec 5, 2026";
-var INFO_UPDATED_AT = "2026-12-05T05:45:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
+var SITE_VERSION = "2026-12-06.1";   /* bump on every change (also in version.json) */
+var INFO_UPDATED = "Dec 6, 2026";
+var INFO_UPDATED_AT = "2026-12-06T05:30:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
 
 var SRC = {
  cal:{t:"K-State 2027–2028 Academic Calendar",u:"https://www.k-state.edu/registrar/students/calendar/2027-2028%20Academic-Calendar-for-Web.pdf",w:"Fall 2027 & Spring 2028 class dates, breaks, finals and commencement",g:"Academics & calendar"},
@@ -116,13 +116,14 @@ var SRC = {
  shr:{t:"K-State Athletics — Suffocating defense carries Seton Hall past K-State, 72-57",u:"https://www.kstatesports.com/news/2026/12/4/mens-basketball-suffocating-defense-carries-seton-hall-past-k-state-72-57",w:"Dec 4, 2026 recap; K-State 3-6; IU Indy next Dec 8, 8 p.m. CT on ESPN+",g:"News & athletics"},
  b12cgr:{t:"Salt Lake Tribune — Utah rallies from 19 down to win Big 12 title over Texas Tech",u:"https://www.sltrib.com/sports/utah-utes/2026/12/04/utah-rallies-past-texas-tech-win/",w:"Dec 4, 2026 Big 12 Championship Game: Utah 34, Texas Tech 33",g:"News & athletics"},
  fbrec:{t:"Kansas State Collegian — Homecoming to heartbreak",u:"https://kstatecollegian.com/2026/12/04/homecoming-to-heartbreak/",w:"Dec 4, 2026 look back at the 2026 football season",g:"News & athletics"},
+ lows:{t:"Roundtable Sports via Yahoo Sports — K-State basketball setting new all-time lows in slow start",u:"https://sports.yahoo.com/mens-college-basketball/articles/kansas-state-wildcats-basketball-setting-190046415.html",w:"Dec 5, 2026: 3-6 start in historical context; IU Indy next Tuesday",g:"News & athletics"},
  roman:{t:"K-State News — The last question (Roman Space Telescope)",u:"https://www.k-state.edu/news/articles/2026/12/lado-samushia-nancy-grace-roman-space-telescope.html",w:"Dec 4, 2026: K-State physicist helps plan the telescope's dark-energy survey",g:"News & athletics"}
 };
 
 var NEWS = [
+ {g:"ath",date:"Dec 5, 2026",t:"Basketball's 3-6 start is one for the record books",s:"K-State's five straight non-conference losses are its first such skid since 1962-63, and only the 1948-49 team (3-7) opened worse. First-year coach Casey Alexander is working with a roster built almost entirely from transfers, with Brandon Rechsteiner leading the team at 16.5 points a game.",src:"lows",by:"Roundtable Sports via Yahoo Sports"},
  {g:"ath",date:"Dec 4, 2026",t:"Offense goes cold as Seton Hall hands K-State a fifth straight loss",s:"K-State led 35-34 at halftime in Newark but managed just 22 points after the break as Seton Hall blocked 12 shots and won 72-57. Brock Vice scored 15 and Brandon Rechsteiner 12; the Cats (3-6) host IU Indy on Tuesday.",src:"shr",by:"K-State Athletics"},
  {g:"ath",date:"Dec 4, 2026",t:"Student paper looks back at Klein's first season",s:"The Collegian's season review traces K-State's 3-0 start to a 4-8 finish with no road wins and a last-place Big 12 finish. Injuries made K-State the only FBS team to start four different quarterbacks in four straight games, while Wendell Gregory, Rodney Fields Jr. and record-setting punter Simon McClannan were bright spots.",src:"fbrec",by:"Kansas State Collegian"},
- {g:"ath",date:"Dec 2, 2026",t:"K-State signs 30 in early signing period",s:"K-State's biggest signing class since 2013 includes 28 high schoolers and two junior-college players from 11 states, led by nine Texans; 27 are expected to enroll in January for spring practice. 247Sports ranks it 28th nationally and Rivals 33rd — both second in the Big 12.",src:"sign",by:"K-State Athletics via Salina Post"},
  {g:"ath",date:"Dec 4, 2026",t:"First football departures emerge ahead of the portal",s:"Quarterback Blake Barnett, edge rusher Darien Whitaker, cornerback Ja'Son Prevard and receiver Larry Porter IV are reported to be moving on from K-State. The transfer portal window opens Jan. 4.",src:"portal",by:"Topeka Capital-Journal"},
  {g:"sal",date:"Dec 3, 2026",t:"Santa flies into Salina's airport Saturday",s:"K-State Salina student clubs host a free \"Candy Canes and Airplanes\" open house Saturday, Dec. 5, from 1 to 4 p.m. at Hangar 509, with holiday-decorated aircraft, ornament crafts and cookies. Santa is due to arrive by plane at 3 p.m.",src:"ccair",by:"KSAL"},
  {g:"sal",date:"Dec 2, 2026",t:"Salina professors patent safer wireless charging",s:"Engineering technology professor Saeed Khan and robotics instructor Chad Bailey patented an antenna system that can wirelessly charge anything from electric cars to aircraft while keeping the electromagnetic field tightly contained. They are working toward commercializing it, including for charging aircraft at vertiports.",src:"wpt",by:"K-State News"},
@@ -190,13 +191,13 @@ var EVENTS = [
    The daily update fills in results, kickoff times/TV, rankings and the bowl picture. */
 var FOOTBALL = {
   season: 2026,
-  asOf: "Dec 5, 2026",
+  asOf: "Dec 6, 2026",
   coach: "Collin Klein (1st season as head coach)",
   conf: "Big 12",
   ranking: { ap: "Not ranked and no votes (Week 14 AP poll, Nov. 29)", cfp: "Not ranked (fifth CFP rankings, Tue., Dec. 1; final rankings come after championship weekend)" },
   confNote: "Season over: K-State finished 4-8 overall and 1-8 in Big 12 play, near the bottom of the conference and its worst league record since 1989. After a 4-2 start the Cats lost their last six, ending with a 38-20 loss at Iowa State on Nov. 28.",
   top25: "Big 12 teams in the Week 14 AP Top 25 (released Sun., Nov. 29): No. 2 Utah (12-0), No. 8 Texas Tech, No. 9 BYU, No. 14 Arizona — which beat K-State in overtime on Senior Day — and No. 16 Houston. Oklahoma State picked up a few votes. In the fifth CFP rankings (Tue., Dec. 1): No. 2 Utah, No. 8 BYU, No. 9 Texas Tech, No. 16 Arizona and No. 18 Houston.",
-  titleGame: "Final: Utah 34, Texas Tech 33 (Fri., Dec. 4, AT&T Stadium, Arlington). Utah trailed 33-14 late in the third quarter, then scored three straight touchdowns — the winner with three seconds left — as QB Devon Dampier threw for 401 yards and four TDs. Unbeaten Utah is the Big 12 champion and earns the league's automatic College Football Playoff bid; the final CFP rankings and bracket follow championship weekend. K-State was not in the race.",
+  titleGame: "Final: Utah 34, Texas Tech 33 (Fri., Dec. 4, AT&T Stadium, Arlington). Utah trailed 33-14 late in the third quarter, then scored three straight touchdowns — the winner with three seconds left — as QB Devon Dampier threw for 401 yards and four TDs. Unbeaten Utah is the Big 12 champion and earns the league's automatic College Football Playoff bid; the final CFP rankings and bracket are released Sunday, Dec. 6. K-State was not in the race.",
   bowlNote: "No bowl this year: K-State finished 4-8, two wins short of bowl eligibility. (K-State had been bowl eligible in 14 of the previous 15 seasons.) On Dec. 2 K-State signed 30 players for 2027 — its largest class since 2013, ranked second in the Big 12 by 247Sports and Rivals — while 15 fifth-year seniors move on. Early departures reported include QB Blake Barnett; the transfer portal opens Jan. 4.",
   bowl: "",          /* e.g. "Bowl: Liberty Bowl vs. ___ · Dec 27 · ESPN" once announced */
   games: [
