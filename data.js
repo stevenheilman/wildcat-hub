@@ -3,9 +3,9 @@
    This is the only file the daily update edits: dates, news, sources.
    Keep summaries in your own words; every event/news item points to a SRC key.
    ===================================================================== */
-var SITE_VERSION = "2026-12-06.1";   /* bump on every change (also in version.json) */
-var INFO_UPDATED = "Dec 6, 2026";
-var INFO_UPDATED_AT = "2026-12-06T05:30:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
+var SITE_VERSION = "2026-12-07.1";   /* bump on every change (also in version.json) */
+var INFO_UPDATED = "Dec 7, 2026";
+var INFO_UPDATED_AT = "2026-12-07T05:35:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
 
 var SRC = {
  cal:{t:"K-State 2027–2028 Academic Calendar",u:"https://www.k-state.edu/registrar/students/calendar/2027-2028%20Academic-Calendar-for-Web.pdf",w:"Fall 2027 & Spring 2028 class dates, breaks, finals and commencement",g:"Academics & calendar"},
@@ -117,14 +117,18 @@ var SRC = {
  b12cgr:{t:"Salt Lake Tribune — Utah rallies from 19 down to win Big 12 title over Texas Tech",u:"https://www.sltrib.com/sports/utah-utes/2026/12/04/utah-rallies-past-texas-tech-win/",w:"Dec 4, 2026 Big 12 Championship Game: Utah 34, Texas Tech 33",g:"News & athletics"},
  fbrec:{t:"Kansas State Collegian — Homecoming to heartbreak",u:"https://kstatecollegian.com/2026/12/04/homecoming-to-heartbreak/",w:"Dec 4, 2026 look back at the 2026 football season",g:"News & athletics"},
  lows:{t:"Roundtable Sports via Yahoo Sports — K-State basketball setting new all-time lows in slow start",u:"https://sports.yahoo.com/mens-college-basketball/articles/kansas-state-wildcats-basketball-setting-190046415.html",w:"Dec 5, 2026: 3-6 start in historical context; IU Indy next Tuesday",g:"News & athletics"},
+ cfpf:{t:"NCAA.com — Final College Football Playoff rankings of 2026",u:"https://www.ncaa.com/news/football/article/2026-12-06/georgia-utah-notre-dame-and-wake-forest-lead-final-college-football-playoff-rankings",w:"Final CFP Top 25 released Sun., Dec. 6, 2026",g:"News & athletics"},
+ cfpbr:{t:"NBC New York — College Football Playoff bracket revealed",u:"https://www.nbcnewyork.com/news/sports/ncaaf/college-football-playoff-bracket-seeds-matchups-bowl-games-2026-27/6580186/",w:"Dec 6, 2026: 12-team seeds, byes and first-round matchups",g:"News & athletics"},
+ ap15:{t:"CBS Sports — Final AP Top 25 before the CFP field is revealed",u:"https://www.cbssports.com/college-football/news/rankings-ap-top-25-poll-wake-forest-miami/",w:"Final regular-season AP poll, released Sun., Dec. 6, 2026",g:"News & athletics"},
+ mbbsch:{t:"K-State Athletics — 2026-27 Men's Basketball Schedule",u:"https://www.kstatesports.com/sports/mens-basketball/schedule",w:"Official dates, tip times (Central) and TV",g:"News & athletics"},
  roman:{t:"K-State News — The last question (Roman Space Telescope)",u:"https://www.k-state.edu/news/articles/2026/12/lado-samushia-nancy-grace-roman-space-telescope.html",w:"Dec 4, 2026: K-State physicist helps plan the telescope's dark-energy survey",g:"News & athletics"}
 };
 
 var NEWS = [
+ {g:"ath",date:"Dec 6, 2026",t:"Three Big 12 teams make the College Football Playoff",s:"Unbeaten Big 12 champion Utah is the No. 2 seed with a first-round bye, while BYU (No. 8 seed) faces Indiana and Texas Tech (No. 10) visits Miami in the opening round. Georgia, Notre Dame and Wake Forest round out the top four seeds.",src:"cfpbr",by:"NBC Sports / NCAA.com"},
  {g:"ath",date:"Dec 5, 2026",t:"Basketball's 3-6 start is one for the record books",s:"K-State's five straight non-conference losses are its first such skid since 1962-63, and only the 1948-49 team (3-7) opened worse. First-year coach Casey Alexander is working with a roster built almost entirely from transfers, with Brandon Rechsteiner leading the team at 16.5 points a game.",src:"lows",by:"Roundtable Sports via Yahoo Sports"},
  {g:"ath",date:"Dec 4, 2026",t:"Offense goes cold as Seton Hall hands K-State a fifth straight loss",s:"K-State led 35-34 at halftime in Newark but managed just 22 points after the break as Seton Hall blocked 12 shots and won 72-57. Brock Vice scored 15 and Brandon Rechsteiner 12; the Cats (3-6) host IU Indy on Tuesday.",src:"shr",by:"K-State Athletics"},
  {g:"ath",date:"Dec 4, 2026",t:"Student paper looks back at Klein's first season",s:"The Collegian's season review traces K-State's 3-0 start to a 4-8 finish with no road wins and a last-place Big 12 finish. Injuries made K-State the only FBS team to start four different quarterbacks in four straight games, while Wendell Gregory, Rodney Fields Jr. and record-setting punter Simon McClannan were bright spots.",src:"fbrec",by:"Kansas State Collegian"},
- {g:"ath",date:"Dec 4, 2026",t:"First football departures emerge ahead of the portal",s:"Quarterback Blake Barnett, edge rusher Darien Whitaker, cornerback Ja'Son Prevard and receiver Larry Porter IV are reported to be moving on from K-State. The transfer portal window opens Jan. 4.",src:"portal",by:"Topeka Capital-Journal"},
  {g:"sal",date:"Dec 3, 2026",t:"Santa flies into Salina's airport Saturday",s:"K-State Salina student clubs host a free \"Candy Canes and Airplanes\" open house Saturday, Dec. 5, from 1 to 4 p.m. at Hangar 509, with holiday-decorated aircraft, ornament crafts and cookies. Santa is due to arrive by plane at 3 p.m.",src:"ccair",by:"KSAL"},
  {g:"sal",date:"Dec 2, 2026",t:"Salina professors patent safer wireless charging",s:"Engineering technology professor Saeed Khan and robotics instructor Chad Bailey patented an antenna system that can wirelessly charge anything from electric cars to aircraft while keeping the electromagnetic field tightly contained. They are working toward commercializing it, including for charging aircraft at vertiports.",src:"wpt",by:"K-State News"},
  {g:"sal",date:"Nov 30, 2026",t:"Garmin gift expands Salina aviation technician training",s:"Garmin and the Kao Family Foundation are giving about $600,000 in cash and avionics equipment to help K-State Salina open an aviation-focused training site in south Johnson County, aimed at growing the aviation maintenance and avionics workforce in the Kansas City area. Campus leaders said more is coming.",src:"garmin",by:"K-State News"},
@@ -150,18 +154,20 @@ var EVENTS = [
  {d:"2026-12-02",c:"fb",t:"Football early signing period opens",s:"K-State signed 30 players on Dec. 2 (28 high school, 2 junior college) · class ranks 2nd in the Big 12 · transfer portal opens Jan. 4",src:"sign"},
  {d:"2026-12-04",c:"bb",t:"Basketball at Seton Hall",s:"Final: Seton Hall 72, K-State 57",time:"6:00 p.m. Central",place:"Prudential Center, Newark, NJ",tv:"truTV",info:"K-State led 35-34 at halftime but scored only 22 in the second half, shooting 34% overall against 12 Seton Hall blocks. Brock Vice had 15 points and Brandon Rechsteiner 12; Jaylen Alexander added 4 steals in his first start. K-State fell to 3-6 with five straight losses.",src:"shr"},
  {d:"2026-12-05",c:"or",t:"Candy Canes and Airplanes at K-State Salina",s:"Free holiday open house · 1–4 p.m. · Santa flies in at 3 p.m.",time:"1:00–4:00 p.m. Central",place:"Hangar 509, 2734 Arnold Ave., Salina, KS",info:"Hosted by K-State Salina student clubs: holiday aircraft display, ornament decorating, letters to Santa, cookies and hot chocolate. Donations support student organizations.",src:"ccair"},
- {d:"2026-12-08",c:"bb",t:"Basketball vs IU Indy",s:"8:00 p.m. CT · ESPN+ · men's/women's doubleheader",time:"8:00 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"ESPN+",info:"K-State (3-6) returns home looking to snap a five-game losing streak.",src:"shr"},
+ {d:"2026-12-08",c:"bb",t:"Basketball vs IU Indy",s:"8:00 p.m. CT · ESPN+ · men's/women's doubleheader",time:"8:00 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"ESPN+",info:"K-State (3-6) returns home looking to snap a five-game losing streak; over the skid, opponents have averaged about 91 points a game.",src:"mbbsch"},
  {d:"2026-12-11",c:"ac",t:"K-State Salina fall commencement",s:"7:00 p.m. · Student Life Center, Salina",time:"7:00 p.m. Central",place:"Student Life Center, K-State Salina",info:"Ceremony for the Salina campus's fall 2026 graduates; speaker is the president and CEO of the Kansas Aviation Museum.",src:"grad"},
- {d:"2026-12-11",c:"bb",t:"Basketball vs Wichita State",s:"7:30 p.m. CT · TNT/truTV · Kansas City, MO",time:"7:30 p.m. Central",place:"T-Mobile Center, Kansas City, MO (neutral site)",tv:"TNT / truTV",info:"In-state matchup played in Kansas City.",src:"bbtv"},
+ {d:"2026-12-11",c:"bb",t:"Basketball vs Wichita State",s:"7:30 p.m. CT · TNT/truTV · Kansas City, MO",time:"7:30 p.m. Central",place:"T-Mobile Center, Kansas City, MO (neutral site)",tv:"TNT / truTV / HBO Max",info:"In-state matchup played in Kansas City.",src:"mbbsch"},
  {d:"2026-12-18",c:"bb",t:"Basketball vs Little Rock",s:"7:00 p.m. CT · ESPN+",time:"7:00 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"ESPN+",src:"espnbb"},
  {d:"2026-12-21",c:"bb",t:"Basketball vs Lindenwood",s:"7:00 p.m. CT · ESPN+",time:"7:00 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"ESPN+",src:"espnbb"},
  {d:"2026-12-29",c:"bb",t:"Basketball vs Omaha",s:"7:00 p.m. CT · ESPN+ · final non-conference game",time:"7:00 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"ESPN+",src:"espnbb"},
- {d:"2027-01-02",c:"bb",t:"Basketball at Baylor — Big 12 opener",s:"Waco, TX · 11:00 a.m. CT",time:"11:00 a.m. Central",place:"Waco, TX",src:"alar"},
+ {d:"2027-01-02",c:"bb",t:"Basketball at Baylor — Big 12 opener",s:"Waco, TX · 11:00 a.m. CT · ESPN/ESPN2",time:"11:00 a.m. Central",place:"Foster Pavilion, Waco, TX",tv:"ESPN or ESPN2",src:"mbbsch"},
  {d:"2026-12-01",c:"ac",t:"K-State First Book feedback due",s:"Weigh in on the three finalists for the 2027 common read for new students",src:"ksfb"},
  {d:"2026-12-15",c:"dl",t:"Competitive scholarship applications due",s:"Supplemental applications for incoming domestic freshmen",src:"compdl"},
  {d:"2027-01-05",c:"bb",t:"Basketball vs Houston — Big 12 home opener",s:"7:30 p.m. CT · FS1 · Bramlage Coliseum",time:"7:30 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"FS1",src:"bbtv"},
  {d:"2027-01-09",c:"bb",t:"Basketball vs Arizona",s:"11:00 a.m. CT · CBS · Bramlage Coliseum",time:"11:00 a.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"CBS",src:"espnbb"},
  {d:"2027-01-12",c:"bb",t:"Basketball at West Virginia",s:"7:30 p.m. CT · CBS Sports Network · Morgantown, WV",time:"7:30 p.m. Central",place:"Hope Coliseum, Morgantown, WV",tv:"CBS Sports Network",src:"espnbb"},
+ {d:"2027-01-16",c:"bb",t:"Basketball vs TCU",s:"7:00 p.m. CT · CBS Sports Network · Bramlage Coliseum",time:"7:00 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"CBS Sports Network",src:"mbbsch"},
+ {d:"2027-01-19",c:"bb",t:"Basketball at Arizona State",s:"7:00 p.m. CT · CBS Sports Network · Tempe, AZ",time:"7:00 p.m. Central",place:"Desert Financial Arena, Tempe, AZ",tv:"CBS Sports Network",src:"mbbsch"},
  {d:"2027-01-23",c:"bb",t:"Basketball vs Kansas",s:"Bramlage Coliseum, Manhattan · Sunflower Showdown · FOX",time:"11:00 a.m. or 7:00 p.m. Central (to be finalized)",place:"Bramlage Coliseum, Manhattan, KS",tv:"FOX",src:"bbtv"},
  {d:"2027-02-01",c:"dl",t:"K-State Scholarship Network (KSN) deadline",s:"Incoming freshmen apply by Feb 1 for college & departmental scholarships",src:"ksn"},
  {d:"2027-02-27",c:"bb",t:"Basketball at Kansas",s:"Allen Fieldhouse, Lawrence · 1:00 p.m. CT · ESPN/ESPN2",time:"1:00 p.m. Central",place:"Allen Fieldhouse, Lawrence, KS",tv:"ESPN or ESPN2",src:"bbtv"},
@@ -191,13 +197,13 @@ var EVENTS = [
    The daily update fills in results, kickoff times/TV, rankings and the bowl picture. */
 var FOOTBALL = {
   season: 2026,
-  asOf: "Dec 6, 2026",
+  asOf: "Dec 7, 2026",
   coach: "Collin Klein (1st season as head coach)",
   conf: "Big 12",
-  ranking: { ap: "Not ranked and no votes (Week 14 AP poll, Nov. 29)", cfp: "Not ranked (fifth CFP rankings, Tue., Dec. 1; final rankings come after championship weekend)" },
+  ranking: { ap: "Not ranked and no votes (final regular-season AP poll, Sun., Dec. 6)", cfp: "Not ranked (final CFP rankings, Sun., Dec. 6)" },
   confNote: "Season over: K-State finished 4-8 overall and 1-8 in Big 12 play, near the bottom of the conference and its worst league record since 1989. After a 4-2 start the Cats lost their last six, ending with a 38-20 loss at Iowa State on Nov. 28.",
-  top25: "Big 12 teams in the Week 14 AP Top 25 (released Sun., Nov. 29): No. 2 Utah (12-0), No. 8 Texas Tech, No. 9 BYU, No. 14 Arizona — which beat K-State in overtime on Senior Day — and No. 16 Houston. Oklahoma State picked up a few votes. In the fifth CFP rankings (Tue., Dec. 1): No. 2 Utah, No. 8 BYU, No. 9 Texas Tech, No. 16 Arizona and No. 18 Houston.",
-  titleGame: "Final: Utah 34, Texas Tech 33 (Fri., Dec. 4, AT&T Stadium, Arlington). Utah trailed 33-14 late in the third quarter, then scored three straight touchdowns — the winner with three seconds left — as QB Devon Dampier threw for 401 yards and four TDs. Unbeaten Utah is the Big 12 champion and earns the league's automatic College Football Playoff bid; the final CFP rankings and bracket are released Sunday, Dec. 6. K-State was not in the race.",
+  top25: "Big 12 teams in the final regular-season AP Top 25 (released Sun., Dec. 6): No. 2 Utah, No. 9 Texas Tech, No. 10 BYU, No. 14 Arizona — which beat K-State in overtime on Senior Day — and No. 16 Houston; Oklahoma State received a few votes. In the final CFP rankings the same day: No. 2 Utah (13-0), No. 8 BYU, No. 10 Texas Tech, No. 16 Arizona and No. 18 Houston.",
+  titleGame: "Final: Utah 34, Texas Tech 33 (Fri., Dec. 4, AT&T Stadium, Arlington). Utah rallied from 33-14 down late in the third quarter, winning on a touchdown with three seconds left as QB Devon Dampier threw for 401 yards and four TDs. Playoff bracket (Dec. 6): Utah is the No. 2 seed with a first-round bye; BYU (No. 8 seed) meets No. 9 Indiana and Texas Tech (No. 10) plays at No. 7 Miami in the first round. Three Big 12 teams made the 12-team field. K-State was not in the race.",
   bowlNote: "No bowl this year: K-State finished 4-8, two wins short of bowl eligibility. (K-State had been bowl eligible in 14 of the previous 15 seasons.) On Dec. 2 K-State signed 30 players for 2027 — its largest class since 2013, ranked second in the Big 12 by 247Sports and Rivals — while 15 fifth-year seniors move on. Early departures reported include QB Blake Barnett; the transfer portal opens Jan. 4.",
   bowl: "",          /* e.g. "Bowl: Liberty Bowl vs. ___ · Dec 27 · ESPN" once announced */
   games: [
