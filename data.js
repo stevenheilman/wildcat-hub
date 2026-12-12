@@ -3,9 +3,9 @@
    This is the only file the daily update edits: dates, news, sources.
    Keep summaries in your own words; every event/news item points to a SRC key.
    ===================================================================== */
-var SITE_VERSION = "2026-12-11.1";   /* bump on every change (also in version.json) */
-var INFO_UPDATED = "Dec 11, 2026";
-var INFO_UPDATED_AT = "2026-12-11T05:23:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
+var SITE_VERSION = "2026-12-12.1";   /* bump on every change (also in version.json) */
+var INFO_UPDATED = "Dec 12, 2026";
+var INFO_UPDATED_AT = "2026-12-12T05:33:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
 
 var SRC = {
  cal:{t:"K-State 2027–2028 Academic Calendar",u:"https://www.k-state.edu/registrar/students/calendar/2027-2028%20Academic-Calendar-for-Web.pdf",w:"Fall 2027 & Spring 2028 class dates, breaks, finals and commencement",g:"Academics & calendar"},
@@ -133,12 +133,14 @@ var SRC = {
  crop:{t:"K-State News — A winning tradition (crop judging national titles)",u:"https://www.k-state.edu/news/articles/2026/12/crop-judging-national-championships.html",w:"Dec 8, 2026: first overall at both fall national contests",g:"News & athletics"},
  resr:{t:"K-State News — Faculty set record research pace",u:"https://www.k-state.edu/news/articles/2026/12/faculty-initiated-competitive-awards-reach-new-heights.html",w:"Dec 9, 2026: FY2027 faculty-initiated awards top $140 million; new intramural grants",g:"News & athletics"},
  wsc:{t:"K-State Athletics — K-State hosts Wichita State in the Wildcat Classic Friday night",u:"https://www.kstatesports.com/news/2026/12/10/k-state-hosts-wichita-state-in-the-wildcat-classic-friday-night",w:"Dec 10, 2026 preview: 7:30 p.m. CT on TNT at T-Mobile Center; series notes; Little Rock next Dec 18",g:"News & athletics"},
+ wsur:{t:"News Radio KMAN — K-State men fight past one-loss Wichita State in Kansas City",u:"https://1350kman.com/2026/12/k-state-men-fight-past-one-loss-wichita-state-for-big-win-in-kansas-city/",w:"Dec 11, 2026 recap: K-State 75, Wichita State 69 at T-Mobile Center",g:"News & athletics"},
+ wsut:{t:"Yahoo Sports — K-State basketball takeaways from a big win over Wichita State",u:"https://sports.yahoo.com/mens-college-basketball/articles/k-state-basketball-takeaways-big-035442858.html",w:"Dec 11, 2026: Malovec 21, Rechsteiner 19, Vice 18 & 13 rebounds; K-State 5-6",g:"News & athletics"},
  psrch:{t:"K-State News — Presidential search committee invites public input and nominations",u:"https://www.k-state.edu/news/articles/2026/12/public-invited-to-participate-in-presidential-search-process.html",w:"Dec 10, 2026: online feedback survey and nomination form",g:"News & athletics"}
 };
 
 var NEWS = [
+ {g:"ath",date:"Dec 11, 2026",t:"K-State knocks off Wichita State in Kansas City",s:"After falling behind by 10 early, K-State tied it 36-36 at the half and pulled away to win 75-69, ending the Shockers' eight-game win streak. Timo Malovec scored 21, Brandon Rechsteiner 19 and Brock Vice had 18 points and 13 rebounds; the Cats (5-6) host Little Rock next on Dec. 18.",src:"wsut",by:"Yahoo Sports / KMAN"},
  {g:"ath",date:"Dec 8, 2026",t:"Basketball snaps five-game skid despite coach's ejection",s:"K-State beat IU Indy 81-66 at Bramlage behind 22 points and 10 rebounds from Brock Vice and a career-high 17 from Timo Malovec, out-rebounding the Jaguars 46-24. Coach Casey Alexander was tossed after two technicals with about six minutes left; the Cats (4-6) meet Wichita State Friday in Kansas City.",src:"iuir",by:"K-State Athletics"},
- {g:"ath",date:"Dec 10, 2026",t:"Cats face hot Wichita State tonight in Kansas City",s:"K-State (4-6) takes on Wichita State (9-1, winners of eight straight and receiving poll votes) at 7:30 p.m. CT Friday at T-Mobile Center, live on TNT. K-State leads the all-time series 23-12, but the Shockers won the last meeting in 2024; their big man William Berg averages about 19 points and 13 rebounds.",src:"wsc",by:"K-State Athletics"},
  {g:"ath",date:"Dec 6, 2026",t:"Three Big 12 teams make the College Football Playoff",s:"Unbeaten Big 12 champion Utah is the No. 2 seed with a first-round bye, while BYU (No. 8 seed) faces Indiana and Texas Tech (No. 10) visits Miami in the opening round. Georgia, Notre Dame and Wake Forest round out the top four seeds.",src:"cfpbr",by:"NBC Sports / NCAA.com"},
  {g:"ath",date:"Dec 5, 2026",t:"Basketball's 3-6 start is one for the record books",s:"K-State's five straight non-conference losses are its first such skid since 1962-63, and only the 1948-49 team (3-7) opened worse. First-year coach Casey Alexander is working with a roster built almost entirely from transfers, with Brandon Rechsteiner leading the team at 16.5 points a game.",src:"lows",by:"Roundtable Sports via Yahoo Sports"},
  {g:"sal",date:"Dec 8, 2026",t:"Salina drone lab helped patrol the Kansas State Fair",s:"K-State Salina's Applied Aviation Research Lab teamed with the Kansas Highway Patrol to fly more than 60 drone missions over five days at the fair, answering dispatch calls and sharing a live map of aircraft, troopers and EMS. The lab also watched for unauthorized hobby drones in the restricted airspace.",src:"khp",by:"K-State News"},
@@ -168,7 +170,7 @@ var EVENTS = [
  {d:"2026-12-05",c:"or",t:"Candy Canes and Airplanes at K-State Salina",s:"Free holiday open house · 1–4 p.m. · Santa flies in at 3 p.m.",time:"1:00–4:00 p.m. Central",place:"Hangar 509, 2734 Arnold Ave., Salina, KS",info:"Hosted by K-State Salina student clubs: holiday aircraft display, ornament decorating, letters to Santa, cookies and hot chocolate. Donations support student organizations.",src:"ccair"},
  {d:"2026-12-08",c:"bb",t:"Basketball vs IU Indy",s:"Final: K-State 81, IU Indy 66",time:"8:00 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"ESPN+",info:"K-State led just 33-31 at halftime before pulling away, winning the boards 46-24 and the paint 40-20 to snap a five-game losing streak. Brock Vice had 22 points and 10 rebounds, Timo Malovec a career-high 17, Montana Wheeler 11 and Jaylen Alexander a career-high 10. Coach Casey Alexander was ejected after back-to-back technicals with 6:32 left (K-State up 65-52); assistant Phil Cunningham finished the game. K-State is 4-6.",src:"iuir"},
  {d:"2026-12-11",c:"ac",t:"K-State Salina fall commencement",s:"7:00 p.m. · Student Life Center, Salina",time:"7:00 p.m. Central",place:"Student Life Center, K-State Salina",info:"Ceremony for the Salina campus's fall 2026 graduates; speaker is the president and CEO of the Kansas Aviation Museum.",src:"grad"},
- {d:"2026-12-11",c:"bb",t:"Basketball vs Wichita State",s:"7:30 p.m. CT · TNT · Kansas City, MO",time:"7:30 p.m. Central",place:"T-Mobile Center, Kansas City, MO (neutral site)",tv:"TNT (stream on HBO Max)",info:"14th Wildcat Classic — in-state matchup played in Kansas City. K-State (4-6) comes in off its win over IU Indy that snapped a five-game skid; Wichita State is 9-1. K-State beat the Shockers 69-60 at this arena in 2023, while Wichita State won the last meeting, 84-65 in 2024. K-State leads the all-time series 23-12. Shockers center William Berg averages 19.2 points and 12.9 rebounds; Wichita State has won eight straight. Radio: K-State Sports Network.",src:"wsc"},
+ {d:"2026-12-11",c:"bb",t:"Basketball vs Wichita State",s:"Final: K-State 75, Wichita State 69",time:"7:30 p.m. Central",place:"T-Mobile Center, Kansas City, MO (neutral site)",tv:"TNT (stream on HBO Max)",info:"14th Wildcat Classic in Kansas City. Wichita State (9-1 coming in) led by as many as 10 in the first half before K-State tied it 36-36 at halftime. K-State shot 49% to the Shockers' 40% and won the paint 36-28. Timo Malovec scored 21, Brandon Rechsteiner 19 with 7 assists, and Brock Vice 18 points and 13 rebounds; Shockers center William Berg played only 14 minutes after an injury. K-State is 5-6 and now leads the all-time series 24-12.",src:"wsur"},
  {d:"2026-12-18",c:"bb",t:"Basketball vs Little Rock",s:"7:00 p.m. CT · ESPN+",time:"7:00 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"ESPN+",src:"espnbb"},
  {d:"2026-12-21",c:"bb",t:"Basketball vs Lindenwood",s:"7:00 p.m. CT · ESPN+",time:"7:00 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"ESPN+",src:"espnbb"},
  {d:"2026-12-29",c:"bb",t:"Basketball vs Omaha",s:"7:00 p.m. CT · ESPN+ · final non-conference game",time:"7:00 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"ESPN+",src:"espnbb"},
@@ -210,7 +212,7 @@ var EVENTS = [
    The daily update fills in results, kickoff times/TV, rankings and the bowl picture. */
 var FOOTBALL = {
   season: 2026,
-  asOf: "Dec 11, 2026",
+  asOf: "Dec 12, 2026",
   coach: "Collin Klein (1st season as head coach)",
   conf: "Big 12",
   ranking: { ap: "Not ranked and no votes (final regular-season AP poll, Sun., Dec. 6)", cfp: "Not ranked (final CFP rankings, Sun., Dec. 6)" },
