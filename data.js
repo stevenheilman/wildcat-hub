@@ -3,9 +3,9 @@
    This is the only file the daily update edits: dates, news, sources.
    Keep summaries in your own words; every event/news item points to a SRC key.
    ===================================================================== */
-var SITE_VERSION = "2026-12-12.1";   /* bump on every change (also in version.json) */
-var INFO_UPDATED = "Dec 12, 2026";
-var INFO_UPDATED_AT = "2026-12-12T05:33:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
+var SITE_VERSION = "2026-12-13.1";   /* bump on every change (also in version.json) */
+var INFO_UPDATED = "Dec 13, 2026";
+var INFO_UPDATED_AT = "2026-12-13T05:38:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
 
 var SRC = {
  cal:{t:"K-State 2027–2028 Academic Calendar",u:"https://www.k-state.edu/registrar/students/calendar/2027-2028%20Academic-Calendar-for-Web.pdf",w:"Fall 2027 & Spring 2028 class dates, breaks, finals and commencement",g:"Academics & calendar"},
@@ -135,20 +135,22 @@ var SRC = {
  wsc:{t:"K-State Athletics — K-State hosts Wichita State in the Wildcat Classic Friday night",u:"https://www.kstatesports.com/news/2026/12/10/k-state-hosts-wichita-state-in-the-wildcat-classic-friday-night",w:"Dec 10, 2026 preview: 7:30 p.m. CT on TNT at T-Mobile Center; series notes; Little Rock next Dec 18",g:"News & athletics"},
  wsur:{t:"News Radio KMAN — K-State men fight past one-loss Wichita State in Kansas City",u:"https://1350kman.com/2026/12/k-state-men-fight-past-one-loss-wichita-state-for-big-win-in-kansas-city/",w:"Dec 11, 2026 recap: K-State 75, Wichita State 69 at T-Mobile Center",g:"News & athletics"},
  wsut:{t:"Yahoo Sports — K-State basketball takeaways from a big win over Wichita State",u:"https://sports.yahoo.com/mens-college-basketball/articles/k-state-basketball-takeaways-big-035442858.html",w:"Dec 11, 2026: Malovec 21, Rechsteiner 19, Vice 18 & 13 rebounds; K-State 5-6",g:"News & athletics"},
+ bsbstf:{t:"K-State Athletics — Growing in the Family Business (baseball)",u:"https://www.kstatesports.com/news/2026/12/9/sports-extra-growing-in-the-family-business",w:"Dec 9, 2026: Thomas Hughes promoted to recruiting coordinator; 2027 roster of 36",g:"News & athletics"},
+ richt:{t:"K-State News — Recognizing a career of discovery (Juergen Richt, NAI Fellow)",u:"https://www.k-state.edu/news/articles/2026/12/juergen-richt-elected-national-academy-inventors.html",w:"Dec 11, 2026: veterinary researcher elected National Academy of Inventors Fellow",g:"News & athletics"},
  psrch:{t:"K-State News — Presidential search committee invites public input and nominations",u:"https://www.k-state.edu/news/articles/2026/12/public-invited-to-participate-in-presidential-search-process.html",w:"Dec 10, 2026: online feedback survey and nomination form",g:"News & athletics"}
 };
 
 var NEWS = [
  {g:"ath",date:"Dec 11, 2026",t:"K-State knocks off Wichita State in Kansas City",s:"After falling behind by 10 early, K-State tied it 36-36 at the half and pulled away to win 75-69, ending the Shockers' eight-game win streak. Timo Malovec scored 21, Brandon Rechsteiner 19 and Brock Vice had 18 points and 13 rebounds; the Cats (5-6) host Little Rock next on Dec. 18.",src:"wsut",by:"Yahoo Sports / KMAN"},
+ {g:"ath",date:"Dec 9, 2026",t:"Baseball shuffles staff roles ahead of 2027",s:"Assistant Thomas Hughes, son of head coach Pete Hughes, was promoted to recruiting coordinator while still running the defense, and Ryan Connolly adds general manager duties. The rebuilt 2027 roster has 36 players, including 17 transfers and 7 freshmen.",src:"bsbstf",by:"K-State Athletics"},
  {g:"ath",date:"Dec 8, 2026",t:"Basketball snaps five-game skid despite coach's ejection",s:"K-State beat IU Indy 81-66 at Bramlage behind 22 points and 10 rebounds from Brock Vice and a career-high 17 from Timo Malovec, out-rebounding the Jaguars 46-24. Coach Casey Alexander was tossed after two technicals with about six minutes left; the Cats (4-6) meet Wichita State Friday in Kansas City.",src:"iuir",by:"K-State Athletics"},
  {g:"ath",date:"Dec 6, 2026",t:"Three Big 12 teams make the College Football Playoff",s:"Unbeaten Big 12 champion Utah is the No. 2 seed with a first-round bye, while BYU (No. 8 seed) faces Indiana and Texas Tech (No. 10) visits Miami in the opening round. Georgia, Notre Dame and Wake Forest round out the top four seeds.",src:"cfpbr",by:"NBC Sports / NCAA.com"},
- {g:"ath",date:"Dec 5, 2026",t:"Basketball's 3-6 start is one for the record books",s:"K-State's five straight non-conference losses are its first such skid since 1962-63, and only the 1948-49 team (3-7) opened worse. First-year coach Casey Alexander is working with a roster built almost entirely from transfers, with Brandon Rechsteiner leading the team at 16.5 points a game.",src:"lows",by:"Roundtable Sports via Yahoo Sports"},
  {g:"sal",date:"Dec 8, 2026",t:"Salina drone lab helped patrol the Kansas State Fair",s:"K-State Salina's Applied Aviation Research Lab teamed with the Kansas Highway Patrol to fly more than 60 drone missions over five days at the fair, answering dispatch calls and sharing a live map of aircraft, troopers and EMS. The lab also watched for unauthorized hobby drones in the restricted airspace.",src:"khp",by:"K-State News"},
  {g:"sal",date:"Dec 7, 2026",t:"Salina psychology instructor honored for teaching",s:"K-State Salina's Joel Matthews, who won a Commerce Bank and W.T. Kemper Foundation outstanding undergraduate teaching award, was profiled for how he connects with students — candid feedback on their writing, an open-door policy and bringing fresh research into class.",src:"jmat",by:"K-State News"},
  {g:"sal",date:"Dec 3, 2026",t:"Santa flies into Salina's airport Saturday",s:"K-State Salina student clubs host a free \"Candy Canes and Airplanes\" open house Saturday, Dec. 5, from 1 to 4 p.m. at Hangar 509, with holiday-decorated aircraft, ornament crafts and cookies. Santa is due to arrive by plane at 3 p.m.",src:"ccair",by:"KSAL"},
+ {g:"man",date:"Dec 11, 2026",t:"Vet med researcher named a National Academy of Inventors Fellow",s:"Juergen Richt, a University Distinguished Professor in the College of Veterinary Medicine known for work on animal and zoonotic diseases such as influenza, earned one of the top honors for academic inventors. He has helped turn more than a dozen innovations into commercial products through the K-State Research Foundation.",src:"richt",by:"K-State News"},
  {g:"man",date:"Dec 10, 2026",t:"Public invited to help shape K-State's presidential search",s:"The search committee for K-State's 16th president, chaired by Board of Regents CEO Jennifer Bonds-Raacke, opened a short online survey about the university's future and the qualities its next leader needs, plus a form for nominating candidates. Responses go to the Regents' search firm; no deadline or hiring timeline was given.",src:"psrch",by:"K-State News"},
  {g:"man",date:"Dec 9, 2026",t:"K-State research funding on a record pace",s:"Faculty-initiated competitive research awards have already passed $140 million in fiscal 2027 — more than all of last year — with over half the year still to go. The university also handed out about $620,000 in new internal seed grants to 21 projects, part of a push toward $300 million a year by 2030.",src:"resr",by:"K-State News"},
- {g:"man",date:"Dec 8, 2026",t:"K-State crop judges sweep both national contests",s:"The crop judging team took first overall at both fall national competitions in Kansas City and Chicago, winning every category along the way, with three team members named All-Americans. It adds to K-State's tally of 51 national titles in the event.",src:"crop",by:"K-State News"},
 ];
 
 /* d=date, c=category, t=title, s=subtitle, time, place, tv, info (extra details), src=SRC key, star */
@@ -212,7 +214,7 @@ var EVENTS = [
    The daily update fills in results, kickoff times/TV, rankings and the bowl picture. */
 var FOOTBALL = {
   season: 2026,
-  asOf: "Dec 12, 2026",
+  asOf: "Dec 13, 2026",
   coach: "Collin Klein (1st season as head coach)",
   conf: "Big 12",
   ranking: { ap: "Not ranked and no votes (final regular-season AP poll, Sun., Dec. 6)", cfp: "Not ranked (final CFP rankings, Sun., Dec. 6)" },
