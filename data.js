@@ -3,9 +3,9 @@
    This is the only file the daily update edits: dates, news, sources.
    Keep summaries in your own words; every event/news item points to a SRC key.
    ===================================================================== */
-var SITE_VERSION = "2026-12-19.1";   /* bump on every change (also in version.json) */
-var INFO_UPDATED = "Dec 19, 2026";
-var INFO_UPDATED_AT = "2026-12-19T05:26:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
+var SITE_VERSION = "2026-12-20.1";   /* bump on every change (also in version.json) */
+var INFO_UPDATED = "Dec 20, 2026";
+var INFO_UPDATED_AT = "2026-12-20T05:20:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
 
 var SRC = {
  cal:{t:"K-State 2027–2028 Academic Calendar",u:"https://www.k-state.edu/registrar/students/calendar/2027-2028%20Academic-Calendar-for-Web.pdf",w:"Fall 2027 & Spring 2028 class dates, breaks, finals and commencement",g:"Academics & calendar"},
@@ -150,6 +150,7 @@ var SRC = {
  lrp:{t:"The Ticket (AP) — Kansas State hoping to build off breakthrough game vs. Little Rock",u:"https://www.theticket.com/2026/12/17/kansas-state-hoping-to-build-off-breakthrough-game-vs-little-rock/",w:"Dec 17, 2026 preview: K-State 5-6, Little Rock 5-7; Trojans' top scorers",g:"News & athletics"},
  carp:{t:"K-State News — Cultivating an environmental career (Charles Carpenter III)",u:"https://www.k-state.edu/news/articles/2026/12/charles-carpenter-be-able-gardening-agriculture-community-building.html",w:"Dec 17, 2026: doctoral student's urban agriculture and community gardening work",g:"News & athletics"},
  witte:{t:"K-State News — Kelli Witte named Professional Staff of the Week",u:"https://www.k-state.edu/news/articles/2026/12/kelli-witte-professional-staff-of-the-week.html",w:"Dec 9, 2026: K-State Salina career services and parent/family coordinator",g:"News & athletics"},
+ ttm:{t:"CBS Miami — Texas Tech falls to Miami 35-33 in double overtime",u:"https://www.cbsnews.com/miami/news/texas-tech-miami-college-football-playoff-double-overtime-december-2026/",w:"Dec 19, 2026 CFP first-round result; Miami meets Utah in the Fiesta Bowl Dec. 30",g:"News & athletics"},
  lrw:{t:"K-State Athletics — Vice's 24 points leads K-State past Little Rock, 88-76",u:"https://www.kstatesports.com/news/2026/12/18/mens-basketball-vices-24-points-leads-k-state-past-little-rock-88-76",w:"Dec 18, 2026 recap: box-score highlights, record 6-6, Lindenwood next Mon., Dec. 21, 7 p.m. CT",g:"News & athletics"},
  seil2:{t:"KSNT via Yahoo Sports — Blake Seiler steps into defensive coordinator role with K-State football",u:"https://sports.yahoo.com/college-football/articles/blake-seiler-steps-defensive-coordinator-170743581.html",w:"Dec 18, 2026: Klein officially announces Seiler as defensive coordinator",g:"News & athletics"},
  joco:{t:"KCTV5 — K-State plans aviation maintenance training center in Johnson County",u:"https://www.kctv5.com/2026/12/15/k-state-plans-aviation-maintenance-training-center-johnson-county/",w:"Dec 15, 2026: proposed aviation maintenance technology training site; location decision hoped for by February",g:"News & athletics"},
@@ -230,13 +231,13 @@ var EVENTS = [
    The daily update fills in results, kickoff times/TV, rankings and the bowl picture. */
 var FOOTBALL = {
   season: 2026,
-  asOf: "Dec 19, 2026",
+  asOf: "Dec 20, 2026",
   coach: "Collin Klein (1st season as head coach)",
   conf: "Big 12",
   ranking: { ap: "Not ranked and no votes (final regular-season AP poll, Sun., Dec. 6)", cfp: "Not ranked (final CFP rankings, Sun., Dec. 6)" },
   confNote: "Season over: K-State finished 4-8 overall and 1-8 in Big 12 play, near the bottom of the conference and its worst league record since 1989. After a 4-2 start the Cats lost their last six, ending with a 38-20 loss at Iowa State on Nov. 28.",
   top25: "Big 12 teams in the final regular-season AP Top 25 (released Sun., Dec. 6): No. 2 Utah, No. 9 Texas Tech, No. 10 BYU, No. 14 Arizona — which beat K-State in overtime on Senior Day — and No. 16 Houston; Oklahoma State received a few votes. In the final CFP rankings the same day: No. 2 Utah (13-0), No. 8 BYU, No. 10 Texas Tech, No. 16 Arizona and No. 18 Houston.",
-  titleGame: "Final: Utah 34, Texas Tech 33 (Fri., Dec. 4, AT&T Stadium, Arlington). Utah rallied from 33-14 down late in the third quarter, winning on a touchdown with three seconds left as QB Devon Dampier threw for 401 yards and four TDs. Playoff bracket (Dec. 6): Utah is the No. 2 seed with a first-round bye; BYU (No. 8 seed) meets No. 9 Indiana and Texas Tech (No. 10) plays at No. 7 Miami in the first round. Three Big 12 teams made the 12-team field. First round: BYU beat defending champion Indiana 31-21 in Provo on Dec. 18 and faces No. 1 Georgia in the Peach Bowl on Jan. 1; Texas Tech plays at Miami Sat., Dec. 19 (6:30 p.m. CT, TNT/truTV/HBO Max). K-State was not in the race.",
+  titleGame: "Final: Utah 34, Texas Tech 33 (Fri., Dec. 4, AT&T Stadium, Arlington). Utah rallied from 33-14 down late in the third quarter, winning on a touchdown with three seconds left as QB Devon Dampier threw for 401 yards and four TDs. Playoff bracket (Dec. 6): Utah is the No. 2 seed with a first-round bye; BYU (No. 8 seed) meets No. 9 Indiana and Texas Tech (No. 10) plays at No. 7 Miami in the first round. Three Big 12 teams made the 12-team field. First round: BYU beat defending champion Indiana 31-21 in Provo on Dec. 18 and faces No. 1 Georgia in the Peach Bowl on Jan. 1; Texas Tech's season ended Sat., Dec. 19 with a 35-33 double-overtime loss at Miami, when a game-tying two-point try in the second overtime fell incomplete; Miami next faces Utah in the Fiesta Bowl on Dec. 30. That leaves BYU and Utah as the Big 12's remaining playoff teams. K-State was not in the race.",
   bowlNote: "No bowl this year: K-State finished 4-8, two wins short of bowl eligibility. (K-State had been bowl eligible in 14 of the previous 15 seasons.) On Dec. 2 K-State signed 30 players for 2027 — its largest class since 2013, ranked second in the Big 12 by 247Sports and Rivals — while 15 fifth-year seniors move on. Early departures reported include QB Blake Barnett; the transfer portal window runs Jan. 4–13, on Dec. 7 reserve cornerback RJ Collins announced he will enter it, and on Dec. 8 leading receiver Jaron Tibbs (61 catches, 669 yards, 6 TDs) was reported to be entering as well. On Dec. 13 former starting QB Avery Johnson, who missed the final six games with injuries, said he will transfer for his last season, and on Dec. 14 USA TODAY Sports reported that defensive coordinator Jordan Peterson and assistant head coach Tim DeRuyter are out. By Dec. 15 the portal list had grown to about a dozen, including sack leader Darien Whitaker, tight end Elias Wilson, receiver Larry Porter IV and defensive tackle Patrick Tackie. On Dec. 18 Klein officially named Blake Seiler (K-State's DC in 2018, most recently at Old Dominion since 2020) defensive coordinator, a day after the Topeka Capital-Journal first reported it. Sophomore Dillon Duff is the only returning quarterback, and Klein plans to add two experienced QBs from the portal.",
   bowl: "",          /* e.g. "Bowl: Liberty Bowl vs. ___ · Dec 27 · ESPN" once announced */
   games: [
