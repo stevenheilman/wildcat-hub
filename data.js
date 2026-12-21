@@ -3,9 +3,9 @@
    This is the only file the daily update edits: dates, news, sources.
    Keep summaries in your own words; every event/news item points to a SRC key.
    ===================================================================== */
-var SITE_VERSION = "2026-12-20.1";   /* bump on every change (also in version.json) */
-var INFO_UPDATED = "Dec 20, 2026";
-var INFO_UPDATED_AT = "2026-12-20T05:20:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
+var SITE_VERSION = "2026-12-21.1";   /* bump on every change (also in version.json) */
+var INFO_UPDATED = "Dec 21, 2026";
+var INFO_UPDATED_AT = "2026-12-21T05:20:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
 
 var SRC = {
  cal:{t:"K-State 2027–2028 Academic Calendar",u:"https://www.k-state.edu/registrar/students/calendar/2027-2028%20Academic-Calendar-for-Web.pdf",w:"Fall 2027 & Spring 2028 class dates, breaks, finals and commencement",g:"Academics & calendar"},
@@ -154,6 +154,7 @@ var SRC = {
  lrw:{t:"K-State Athletics — Vice's 24 points leads K-State past Little Rock, 88-76",u:"https://www.kstatesports.com/news/2026/12/18/mens-basketball-vices-24-points-leads-k-state-past-little-rock-88-76",w:"Dec 18, 2026 recap: box-score highlights, record 6-6, Lindenwood next Mon., Dec. 21, 7 p.m. CT",g:"News & athletics"},
  seil2:{t:"KSNT via Yahoo Sports — Blake Seiler steps into defensive coordinator role with K-State football",u:"https://sports.yahoo.com/college-football/articles/blake-seiler-steps-defensive-coordinator-170743581.html",w:"Dec 18, 2026: Klein officially announces Seiler as defensive coordinator",g:"News & athletics"},
  joco:{t:"KCTV5 — K-State plans aviation maintenance training center in Johnson County",u:"https://www.kctv5.com/2026/12/15/k-state-plans-aviation-maintenance-training-center-johnson-county/",w:"Dec 15, 2026: proposed aviation maintenance technology training site; location decision hoped for by February",g:"News & athletics"},
+ lin:{t:"K-State Athletics — K-State hosts Lindenwood Monday night",u:"https://www.kstatesports.com/news/2026/12/20/mens-basketball-k-state-hosts-lindenwood-monday-night",w:"Dec 20, 2026 preview: 7:01 p.m. CT tip on ESPN+; records, series notes; Omaha next Dec 29",g:"News & athletics"},
  byuin:{t:"WLKY — No. 9 Indiana knocked out of College Football Playoff by No. 8 BYU",u:"https://www.wlky.com/article/indiana-byu-college-football-playoff-score/74748413",w:"Dec 18, 2026: BYU 31, Indiana 21; BYU plays No. 1 Georgia in the Peach Bowl Jan. 1",g:"News & athletics"},
 };
 
@@ -191,7 +192,7 @@ var EVENTS = [
  {d:"2026-12-11",c:"ac",t:"K-State Salina fall commencement",s:"7:00 p.m. · Student Life Center, Salina",time:"7:00 p.m. Central",place:"Student Life Center, K-State Salina",info:"Ceremony for the Salina campus's fall 2026 graduates; speaker is the president and CEO of the Kansas Aviation Museum.",src:"grad"},
  {d:"2026-12-11",c:"bb",t:"Basketball vs Wichita State",s:"Final: K-State 75, Wichita State 69",time:"7:30 p.m. Central",place:"T-Mobile Center, Kansas City, MO (neutral site)",tv:"TNT (stream on HBO Max)",info:"14th Wildcat Classic in Kansas City. Wichita State (9-1 coming in) led by as many as 10 in the first half before K-State tied it 36-36 at halftime. K-State shot 49% to the Shockers' 40% and won the paint 36-28. Timo Malovec scored 21, Brandon Rechsteiner 19 with 7 assists, and Brock Vice 18 points and 13 rebounds; Shockers center William Berg played only 14 minutes after an injury. K-State is 5-6 and now leads the all-time series 24-12.",src:"wsur"},
  {d:"2026-12-18",c:"bb",t:"Basketball vs Little Rock",s:"Final: K-State 88, Little Rock 76",time:"7:00 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"ESPN+",info:"K-State led 41-30 at halftime and shot 51% (13 of 32 from three) with a season-high 24 assists, turning 17 Little Rock turnovers into 28 points. Brock Vice had 24 points, Brandon Rechsteiner 19, Timo Malovec 13 and Isaiah Abraham 10. Third straight win; K-State is 6-6.",src:"lrw"},
- {d:"2026-12-21",c:"bb",t:"Basketball vs Lindenwood",s:"7:00 p.m. CT · ESPN+ · K-State 6-6, Lindenwood 6-7",time:"7:00 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"ESPN+",src:"espnbb"},
+ {d:"2026-12-21",c:"bb",t:"Basketball vs Lindenwood",s:"7:01 p.m. CT tip · ESPN+ · K-State 6-6, Lindenwood 6-8",time:"7:01 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"ESPN+ · Radio: K-State Sports Network (KMAN 1350, WIBW 580)",info:"First-ever meeting with Lindenwood of the Ohio Valley Conference (K-State is 14-0 all-time against current OVC schools). K-State has won three straight, and a win would put the Cats over .500 for the first time since mid-January 2026. Lindenwood's three-game win streak ended Saturday at Kansas City; Shamiere Green (12.3 ppg) and Marsai Mason (10.8 ppg) lead the Lions.",src:"lin"},
  {d:"2026-12-29",c:"bb",t:"Basketball vs Omaha",s:"7:00 p.m. CT · ESPN+ · final non-conference game",time:"7:00 p.m. Central",place:"Bramlage Coliseum, Manhattan, KS",tv:"ESPN+",src:"espnbb"},
  {d:"2027-01-02",c:"bb",t:"Basketball at Baylor — Big 12 opener",s:"Waco, TX · 11:00 a.m. CT · ESPN2",time:"11:00 a.m. Central",place:"Foster Pavilion, Waco, TX",tv:"ESPN2",src:"live"},
  {d:"2026-12-01",c:"ac",t:"K-State First Book feedback due",s:"Weigh in on the three finalists for the 2027 common read for new students",src:"ksfb"},
@@ -231,7 +232,7 @@ var EVENTS = [
    The daily update fills in results, kickoff times/TV, rankings and the bowl picture. */
 var FOOTBALL = {
   season: 2026,
-  asOf: "Dec 20, 2026",
+  asOf: "Dec 21, 2026",
   coach: "Collin Klein (1st season as head coach)",
   conf: "Big 12",
   ranking: { ap: "Not ranked and no votes (final regular-season AP poll, Sun., Dec. 6)", cfp: "Not ranked (final CFP rankings, Sun., Dec. 6)" },
