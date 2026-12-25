@@ -3,9 +3,9 @@
    This is the only file the daily update edits: dates, news, sources.
    Keep summaries in your own words; every event/news item points to a SRC key.
    ===================================================================== */
-var SITE_VERSION = "2026-12-24.1";   /* bump on every change (also in version.json) */
-var INFO_UPDATED = "Dec 24, 2026";
-var INFO_UPDATED_AT = "2026-12-24T05:20:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
+var SITE_VERSION = "2026-12-25.1";   /* bump on every change (also in version.json) */
+var INFO_UPDATED = "Dec 25, 2026";
+var INFO_UPDATED_AT = "2026-12-25T05:20:00-06:00";   /* exact time of the last data update (ISO, Central offset) */
 
 var SRC = {
  cal:{t:"K-State 2027–2028 Academic Calendar",u:"https://www.k-state.edu/registrar/students/calendar/2027-2028%20Academic-Calendar-for-Web.pdf",w:"Fall 2027 & Spring 2028 class dates, breaks, finals and commencement",g:"Academics & calendar"},
@@ -162,6 +162,8 @@ var SRC = {
  hbrk:{t:"Wichita Eagle via Yahoo Sports — Kansas State enters holiday break playing its best basketball",u:"https://sports.yahoo.com/mens-college-basketball/articles/kansas-state-enters-holiday-break-123000615.html",w:"Dec 23, 2026: four-game win streak, Malovec's surge, Big 12 projections",g:"News & athletics"},
  yir:{t:"K-State News — K-State's 2026 year in review",u:"https://www.k-state.edu/news/articles/2026/12/wrapped-top-stories-year-review.html",w:"Dec 21, 2026: top university stories of the year",g:"News & athletics"},
  mlk:{t:"K-State News — Celebrate Martin Luther King Jr. Observance Week Jan. 23-29, 2027",u:"https://www.k-state.edu/news/articles/2026/12/mlk-observance-week-events.html",w:"Dec 21, 2026: Manhattan campus events schedule",g:"News & athletics"},
+ kitn:{t:"K-State in the News — December 2026",u:"https://www.k-state.edu/news/articles/in-the-news/26/Dec26.html",w:"Dec 21, 2026 roundup: Alumni Center renovation, three-year UAS degree coverage",g:"News & athletics"},
+ alumc:{t:"K-State Alumni Association — 5 things to know about the Alumni Center renovation",u:"https://www.k-state.com/news/aspotilovefullwellcampaign.php",w:"Campaign goals and planned upgrades, funded by private gifts",g:"News & athletics"},
  byuin:{t:"WLKY — No. 9 Indiana knocked out of College Football Playoff by No. 8 BYU",u:"https://www.wlky.com/article/indiana-byu-college-football-playoff-score/74748413",w:"Dec 18, 2026: BYU 31, Indiana 21; BYU plays No. 1 Georgia in the Peach Bowl Jan. 1",g:"News & athletics"},
 };
 
@@ -173,9 +175,9 @@ var NEWS = [
  {g:"sal",date:"Dec 17, 2026",t:"Salina gets Kansas's first three-year bachelor's degree",s:"The Board of Regents approved a 96-credit-hour Bachelor of Specialized Study in uncrewed aircraft systems at K-State Salina, letting students finish in three years instead of four. It could start as soon as spring 2028, pending Higher Learning Commission approval.",src:"uas3",by:"K-State News"},
  {g:"sal",date:"Dec 15, 2026",t:"K-State plans aviation maintenance training center near Kansas City",s:"The university wants to open an aviation maintenance technology training site in Johnson County — possibly near its Olathe campus — to help close the region's aviation workforce gap. Officials hope to pick a location by February; no opening date or cost has been given.",src:"joco",by:"KCTV5"},
  {g:"sal",date:"Dec 9, 2026",t:"Salina career coordinator honored campuswide",s:"Kelli Witte, K-State Salina's career services coordinator — who also serves as the campus's parent and family coordinator and runs events like its Resource and Career Fair — was named K-State's Professional Staff of the Week and recognized at the Dec. 8 basketball game. She's been at K-State 12 years and was Salina's 2026 Professional Staff of the Year.",src:"witte",by:"K-State News"},
+ {g:"man",date:"Dec 21, 2026",t:"Alumni Center closes for a $6.6 million makeover",s:"The K-State Alumni Center in Manhattan has closed for a donor-funded renovation with new lighting, furniture, tech upgrades and better indoor-outdoor event space. It's set to reopen next fall, with a grand reopening planned for Sept. 11, 2027.",src:"kitn",by:"K-State News (via Wildcat 91.9)"},
  {g:"man",date:"Dec 21, 2026",t:"K-State looks back on 2026",s:"The university's year-in-review roundup highlights a $135 million veterinary diagnostic lab groundbreaking, a Day of Giving that topped $7.5 million, national crop-judging titles and Marc Johnson's selection as interim president. A Salina student project with the Cosmosphere building a space-station VR game also made the list.",src:"yir",by:"K-State News"},
  {g:"man",date:"Dec 21, 2026",t:"MLK Observance Week set for late January",s:"The Manhattan campus will mark Martin Luther King Jr. Observance Week Jan. 23–29 with a day of service, a civil rights teach-in, a presidential luncheon and lecture, and a candlelight wreath-laying ceremony.",src:"mlk",by:"K-State News"},
- {g:"man",date:"Dec 21, 2026",t:"Five-major senior wins a Marshall Scholarship",s:"Senior Emma Hamilton, who studies entomology, agronomy, global food systems, international studies and Spanish, is one of 54 Americans picked this year. She plans to earn two master's degrees in England focused on pest management and food security.",src:"marsh",by:"K-State News"},
 ];
 
 /* d=date, c=category, t=title, s=subtitle, time, place, tv, info (extra details), src=SRC key, star */
@@ -239,7 +241,7 @@ var EVENTS = [
    The daily update fills in results, kickoff times/TV, rankings and the bowl picture. */
 var FOOTBALL = {
   season: 2026,
-  asOf: "Dec 24, 2026",
+  asOf: "Dec 25, 2026",
   coach: "Collin Klein (1st season as head coach)",
   conf: "Big 12",
   ranking: { ap: "Not ranked and no votes (final regular-season AP poll, Sun., Dec. 6)", cfp: "Not ranked (final CFP rankings, Sun., Dec. 6)" },
